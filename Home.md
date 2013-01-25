@@ -1,3 +1,5 @@
 Welcome to the robovm wiki!
 
-[Performing a release](PerformRelease)
+[User documentation](UserDocs)
+
+[Developer documentation](DevDocs)
