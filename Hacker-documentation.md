@@ -72,9 +72,20 @@ If `$ROBOVM_DEV_ROOT` is set `bin/robovm` will use the compiler matching `$ROBOV
 
 If you're hacking on the vm code it is often necessary to debug that code. First you have to build debug versions of the vm core libraries as described above. You can then build and debug an executable linked against the debug version of the libraries using:
 ```
-$ export ROBOVM_DEV_ROOT=/path/to/checkout/repository 
+$ export ROBOVM_DEV_ROOT=/path/to/checked/out/repository 
 $ $ROBOVM_DEV_ROOT/robovm -cp ... -verbose -use-debug-libs -d /tmp/foo org.my.main.Class
 $ gdb /tmp/foo/org.my.main.Class
 ```
 
-## 
+## Controlling a RoboVM executable
+
+An executable produced with RoboVM can be controlled from the command line using a few special command line options. All options start with `-rvm:`. These options have to be specified before any non `-rvm:` option on the command line and will not be visible to the Java program.
+
+* `-rvm:log=silent|fatal|error|warn|info|debug|trace`  
+  Enables log messages from the vm core code. If not specified the default logging level is `error`.
+* `-rvm:mx<size>[k|K|m|M|g|G]`  
+  Sets the max heap size in bytes, kB, MB or GB. E.g. `-rvm:mx=128M` sets the max heap size to 128 MB.
+* `-rvm:ms<size>[k|K|m|M|g|G]` 
+  Sets the initial heap size. The value is interpreted the same as the `-rvm:mx` values.
+* `-rvm:MainClass`  
+  Sets the main class to be launched if no main class was specified when the executable was compiled.
