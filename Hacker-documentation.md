@@ -62,6 +62,10 @@ The rest of RoboVM is built using Maven. In the root of the checked out reposito
 $ mvn -DskipTests=true clean install
 ```
 
+## Source code layout
+
+TBW
+
 ## The ROBOVM_DEV_ROOT environment variable
 
 When developing RoboVM it is convenient to be able to run the compiler and link against the vm core libraries and runtime classes without creating a distribution package first. The `bin/robovm` script and the compiler code look for the `$ROBOVM_DEV_ROOT` environment variable when determining how to launch the compiler and what to link against. 
@@ -85,7 +89,19 @@ An executable produced with RoboVM can be controlled from the command line using
   Enables log messages from the vm core code. If not specified the default logging level is `error`.
 * `-rvm:mx<size>[k|K|m|M|g|G]`  
   Sets the max heap size in bytes, kB, MB or GB. E.g. `-rvm:mx=128M` sets the max heap size to 128 MB.
-* `-rvm:ms<size>[k|K|m|M|g|G]` 
+* `-rvm:ms<size>[k|K|m|M|g|G]`  
   Sets the initial heap size. The value is interpreted the same as the `-rvm:mx` values.
 * `-rvm:MainClass`  
   Sets the main class to be launched if no main class was specified when the executable was compiled.
+
+## Working with the code in Eclipse
+
+TBW
+
+## Syncing with Android
+
+TBW
+
+## Performing a release
+
+TBW
