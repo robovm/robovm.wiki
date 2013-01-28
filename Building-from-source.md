@@ -1,0 +1,61 @@
+## Prerequisites
+
+In order to get the source code and build RoboVM you will need the following tools:
+
+* [Git](http://git-scm.com)
+* [CMake](http://www.cmake.org) 2.8.8 or newer
+* Java JDK 6 or newer - [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or [OpenJDK](http://openjdk.java.net) should work
+* [Maven 3](http://maven.apache.org)
+* C/C++ compiler - GCC on Linux, clang on Mac OS X
+
+### Mac OS X
+
+Download and install Java SE JDK 7 from Oracle. Make sure `$JAVA_HOME` is set properly by adding
+```
+export JAVA_HOME=$(/usr/libexec/java_home)
+```
+to ~/.profile.
+
+Install [Xcode 4.5.2 from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). It includes clang and git. Once installed start Xcode and install the _Command Line Tools_ component from the _Downloads_ section under the _Xcode → Preferences..._ menu.
+
+Download and install CMake.
+
+Get Maven from the URL above and install it.
+
+### Ubuntu 12.04 (AMD64)
+
+Most of the required tools are available in the standard Ubuntu repositories:
+```
+$ sudo apt-get install build-essential gcc-multilib git openjdk-7-jdk maven
+```
+
+The cmake version in Ubuntu 12.04 is too old so we use the version from Ubuntu 12.10:
+```
+$ wget http://us.archive.ubuntu.com/ubuntu/pool/main/c/cmake/cmake_2.8.9-0ubuntu1_amd64.deb
+$ wget http://us.archive.ubuntu.com/ubuntu/pool/main/c/cmake/cmake-data_2.8.9-0ubuntu1_all.deb
+$ sudo dpkg -i cmake*.deb
+```
+
+## Building the vm core libraries
+
+The code of the vm core libraries is in the `vm/` folder in the repository. To start a build run 
+```
+$ vm/build.sh
+```
+By default this script will build both debug and release builds for all architectures that can be built on your host machine. There are few command line options to control the build type and targets to build for. For help run:
+```
+$ vm/build.sh --help
+```
+
+The build script installs the static library files produced by the build to `vm/target/binaries/`. If you've made a change to the vm code that you want to check in to the Git repository or want to use in a RoboVM distribution the libraries you've built have to be copied to `vm/binaries/`. Run
+```
+$ vm/copy-binaries.sh
+```
+to `rsync` the files in `vm/target/binaries/` with `vm/binaries/`. Only the release files will be synced.
+
+## Building the other components
+
+The rest of RoboVM is built using Maven. In the root of the checked out repository:
+```
+$ mvn -DskipTests=true clean install
+```
