@@ -37,7 +37,7 @@ Native `float` maps to Java's `float` and native `double` maps to Java's `double
 
 ## Pointers
 
-The simplest way to map a pointer is either pass it in a Java `int` (assumes 32-bit pointers) or as a Java `long` annotated with `@Pointer`. The bro compiler will handle the 64-bit to 32-bit conversions if the target architecture uses 32-bit pointers. Here's an example that calls [`getenv(char*)`](http://pubs.opengroup.org/onlinepubs/009696799/functions/getenv.html) to get the value of the `HOME` environemt variable:
+The simplest way to map a pointer is either pass it in a Java `int` (assumes 32-bit pointers) or as a Java `long` annotated with `@Pointer`. The bro compiler will handle the 64-bit to 32-bit conversions if the target architecture uses 32-bit pointers. Here's an example that calls [`getenv(char*)`](http://pubs.opengroup.org/onlinepubs/009696799/functions/getenv.html) to get the value of the `HOME` environment variable:
 ```java
 import org.robovm.rt.*;
 import org.robovm.rt.bro.*;
@@ -56,9 +56,65 @@ public class Getenv1 {
     }
 }
 ```
+This example uses the `org.robovm.rt.VM` class to convert zero-terminated C strings into Java `String` objects. bro provides special pointer classes for each of the Java primitive types which we can use to make this example look nicer:
+```java
+import org.robovm.rt.bro.*;
+import org.robovm.rt.bro.annotation.*;
+import org.robovm.rt.bro.ptr.*;
+
+@Library("c")
+public class Getenv2 {
+    static {
+        Bro.bind();
+    }
+    @Bridge private static native BytePtr getenv(BytePtr name);
+    public static void main(String[] args) {
+        System.out.println(getenv(BytePtr.toBytePtrAsciiZ("HOME")).toStringAsciiZ());
+    }
+}
+```
 
 ## Structs
+
+```java
+import org.robovm.rt.bro.*;
+import org.robovm.rt.bro.annotation.*;
+import org.robovm.rt.bro.ptr.*;
+
+@Library("c")
+public class Gettimeofday {
+
+    public static final class Timeval extends Struct<Timeval> {
+        @StructMember(0)
+        public native int tv_sec();
+        @StructMember(0)
+        public native Timeval tv_sec(int i);
+        @StructMember(1)
+        public native int tv_usec();
+        @StructMember(1)
+        public native Timeval tv_usec(int i);
+    }
+    
+    static {
+        Bro.bind();
+    }
+    @Bridge private static native int gettimeofday(@ByRef Timeval tp, VoidPtr tzp);
+    public static void main(String[] args) {
+        Timeval t = new Timeval();
+        gettimeofday(t, null);
+        System.out.format("Seconds since epoch: %d\n", t.tv_sec());
+    }
+}
+```
+
+## Native heap
+
+## Arrays
+
+## Callbacks
 
 ## Enums
 
 ## Bit fields
+
+## Mapping custom types
