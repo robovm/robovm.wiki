@@ -1,4 +1,4 @@
-Bro (Swedish for bridge, pronounced broo) is a RoboVM specific API that enables Java code to call directly into native code without using JNI. It has been inspired by [JNA](https://github.com/twall/jna), [BridJ](http://code.google.com/p/bridj/) and [.NET's P/Invoke](http://en.wikipedia.org/wiki/Platform_Invocation_Services). 
+Bro is a RoboVM specific API that enables Java code to call directly into native code without using JNI. It has been inspired by [JNA](https://github.com/twall/jna), [BridJ](http://code.google.com/p/bridj/) and [.NET's P/Invoke](http://en.wikipedia.org/wiki/Platform_Invocation_Services). Bro is the Swedish word for bridge and is pronounced broo.
 
 Let's introduce bro with the most simple example possible:
 ```java
@@ -76,6 +76,7 @@ public class Getenv2 {
 
 ## Structs
 
+C `struct` types are mapped to Java by extending the bro `Struct` class. Struct classes must be `final` Each member of the C struct is mapped by a getter method and a setter method that must be annotated with the bro `@StructMember` annotation and given the index of the member in the struct. The names of the getter and setter can follow the Java Beans style convention for Java Beans properties but doesn't have to. Here's a simple example which maps `struct timeval` and calls [`gettimeofday()`](http://pubs.opengroup.org/onlinepubs/009695399/functions/gettimeofday.html):
 ```java
 import org.robovm.rt.bro.*;
 import org.robovm.rt.bro.annotation.*;
@@ -104,6 +105,48 @@ public class Gettimeofday {
         gettimeofday(t, null);
         System.out.format("Seconds since epoch: %d\n", t.tv_sec());
     }
+}
+```
+The type of the struct member is determined by the return value of the getter and the single argument of the setter method (these have to be identical). The setter must either return no value (i.e. `void`) or return the `Struct` type itself. The latter style makes it possible to chain setter calls.
+
+The `@ByRef` and `@ByVal` annotations can be used to control how a `Struct` object is returned from a method or passed as a parameter to a method. `@ByRef` means pass as pointer and is the default. `@ByVal` means pass by value. The default can be changed to `@ByVal` for a particular `Struct` class by annotating the class with `@ByVal`.
+
+`Struct` classes can contain other `Struct` objects as members, either by value or by reference (i.e. by pointer). The default is `@ByRef` with the same possibilities to override the default as for methods.
+
+Here's an example of how the Cocoa Touch C `struct` `CGRect` is mapped to Java in the RoboVM Cocoa Touch bindings:
+
+C:
+```c
+struct CGRect {
+    CGPoint origin;
+    CGSize size;
+};
+```
+
+Java:
+```java
+import org.robovm.rt.bro.*;
+import org.robovm.rt.bro.annotation.*;
+
+public final class CGRect extends Struct<CGRect> {
+    public CGRect() {}
+    public CGRect(float x, float y, float width, float height) {
+        origin().x(x).y(y);
+        size().width(width).height(height);
+    }
+    public CGRect(CGPoint origin, CGSize size) {
+        origin(origin);
+        size(size);
+    }
+    
+    @StructMember(0)
+    public native @ByVal CGPoint origin();
+    @StructMember(0)
+    public native CGRect origin(@ByVal CGPoint origin);
+    @StructMember(1)
+    public native @ByVal CGSize size();
+    @StructMember(1)
+    public native CGRect size(@ByVal CGSize size);
 }
 ```
 
