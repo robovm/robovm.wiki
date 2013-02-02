@@ -113,7 +113,7 @@ The `@ByRef` and `@ByVal` annotations can be used to control how a `Struct` obje
 
 `Struct` classes can contain other `Struct` objects as members, either by value or by reference (i.e. by pointer). The default is `@ByRef` with the same possibilities to override the default as for methods.
 
-Here's an example of how the Cocoa Touch C `struct` `CGRect` is mapped to Java in the RoboVM Cocoa Touch bindings:
+Here's an example of how the Cocoa Touch C `struct CGRect` is mapped to Java in the RoboVM Cocoa Touch bindings:
 
 C:
 ```c
@@ -150,7 +150,15 @@ public final class CGRect extends Struct<CGRect> {
 }
 ```
 
-## Native heap
+## Memory handling
+
+When creating an instance of a `Struct` class bro actually allocates two memory regions. One for the Java object and one for the struct data. The default is to allocate the struct data on the Java heap. This means that the data will be garbage collected when the garbage collector determines that the struct data isn't referenced from any other memory allocated on the garbage collected heap. This won't work for native code that holds on to reference beyond a native function call since the native heap is unknown to the garbage collector. If the native function calls `free()` on the memory when it's done with it the Java side has to use `malloc()` to allocate it on the native heap. E.g.:
+
+```java
+MyStruct p = Struct.malloc(MyStruct.class);
+```
+
+The memory region allocated to hold a struct's data will always be zeroed out no matter if using the Java heap or the native heap.
 
 ## Arrays
 
