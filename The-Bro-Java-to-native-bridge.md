@@ -158,9 +158,36 @@ When creating an instance of a `Struct` class bro actually allocates two memory 
 MyStruct p = Struct.malloc(MyStruct.class);
 ```
 
+If the native side holds on to a memory region allocated on the GCed heap care must be taken on the Java side to make sure that memory isn't collected until the native side is done with it. As long as the Java `Struct` instance is referenced on the Java side the struct data can't be collected.
+
 The memory region allocated to hold a struct's data will always be zeroed out no matter if using the Java heap or the native heap.
 
-## Arrays
+## Native arrays
+
+Here's an example of how to allocate an array of a `Struct` type `MyStruct`:
+
+```java
+MyStruct l = Struct.allocate(MyStruct.class, 10);
+```
+
+This allocates a contiguous memory region big enough to hold 10 `MyStruct` instances. The `Struct` class defines a number of methods that can be used to iterate over these, e.g. `next()` and `previous()`. `Struct` also implements the `Iterable` interface:
+
+```java
+for (MyStruct o : l) {
+    ...
+    if (l.someMember() == 100) {
+        break;
+    }
+}
+```
+
+Note that the `Iterator` used when `for`-looping like this is unbounded so a `break` is required to finish the loop.
+
+The `BytePtr` class we saw earlier and the other pointer classes in `org.robovm.rt.bro.ptr` are in fact `Struct` classes as well so to allocate a native array of 100 `int` values one could do:
+
+```java
+IntPtr myInts = Struct.allocate(IntPtr.class, 100);
+```
 
 ## Callbacks
 
