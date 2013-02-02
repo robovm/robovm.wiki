@@ -3,6 +3,7 @@ Bro (Swedish for bridge, pronounced broo) is a RoboVM specific API that enables 
 Let's introduce bro with the most simple example possible:
 ```java
 import org.robovm.rt.bro.*;
+import org.robovm.rt.bro.annotation.*;
 
 @Library("c")
 public class Abs {
@@ -16,7 +17,7 @@ public class Abs {
 }
 ```
 
-This example binds the `Abs.abs()` method to the [`abs()`](http://pubs.opengroup.org/onlinepubs/009695399/functions/abs.html) function in the `libc` system library. The `@Library` class annotation specifies which dynamic library bro should use to bind the `@Bridge` annotated methods in the class to (bro will prepend `lib` and append `.so` to the specified library name when searching for a matching library). The call to `Bro.bind()` in the static initializer binds the `@Bridge` methods when the `Abs` class is loaded. During binding bro will use [`dlopen`](http://pubs.opengroup.org/onlinepubs/009695399/functions/dlopen.html) and [`dlsym`](http://pubs.opengroup.org/onlinepubs/009695399/functions/dlsym.html) to resolve the `@Bridge` annotated methods. If the `@Bridge` annotation doesn't specify the symbol to bind to the method name will be used.
+This example binds the `Abs.abs()` method to the [`abs(int)`](http://pubs.opengroup.org/onlinepubs/009695399/functions/abs.html) function in the `libc` system library. The `@Library` class annotation specifies which dynamic library bro should use to bind the `@Bridge` annotated methods in the class to (bro will prepend `lib` and append `.so` to the specified library name when searching for a matching library). The call to `Bro.bind()` in the static initializer binds the `@Bridge` methods when the `Abs` class is loaded. During binding bro will use [`dlopen`](http://pubs.opengroup.org/onlinepubs/009695399/functions/dlopen.html) and [`dlsym`](http://pubs.opengroup.org/onlinepubs/009695399/functions/dlsym.html) to resolve the `@Bridge` annotated methods. If the `@Bridge` annotation doesn't specify the symbol to bind to the method name will be used.
 
 ## Mapping of primitive types
 
@@ -32,5 +33,32 @@ Native integer types (`char`, `int32_t`, `float`) are mapped to Java integer typ
 
 Note that unsigned types (e.g. `uint32_t`) are mapped to the signed Java type of the same size.
 
-Native `float` maps to Java's `float` and `double` maps to Java's `double`.
+Native `float` maps to Java's `float` and native `double` maps to Java's `double`.
 
+## Pointers
+
+The simplest way to map a pointer is either pass it in a Java `int` (assumes 32-bit pointers) or as a Java `long` annotated with `@Pointer`. The bro compiler will handle the 64-bit to 32-bit conversions if the target architecture uses 32-bit pointers. Here's an example that calls [`getenv(char*)`](http://pubs.opengroup.org/onlinepubs/009696799/functions/getenv.html) to get the value of the `HOME` environemt variable:
+```java
+import org.robovm.rt.*;
+import org.robovm.rt.bro.*;
+import org.robovm.rt.bro.annotation.*;
+
+@Library("c")
+public class Getenv1 {
+    static {
+        Bro.bind();
+    }
+    @Bridge private static native @Pointer long getenv(@Pointer long name);
+    public static void main(String[] args) {
+        long name = VM.getStringUTFChars("HOME");
+        long value = getenv(name);
+        System.out.println(VM.newStringUTF(value));
+    }
+}
+```
+
+## Structs
+
+## Enums
+
+## Bit fields
