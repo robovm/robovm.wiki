@@ -113,7 +113,7 @@ The `@ByRef` and `@ByVal` annotations can be used to control how a `Struct` obje
 
 `Struct` classes can contain other `Struct` objects as members, either by value or by reference (i.e. by pointer). The default is `@ByRef` with the same possibilities to override the default as for methods.
 
-Here's an example of how the Cocoa Touch C `struct CGRect` is mapped to Java in the RoboVM Cocoa Touch bindings:
+Here's an example of how the Cocoa Touch `struct CGRect` type is mapped to Java in the RoboVM Cocoa Touch bindings:
 
 C:
 ```c
@@ -189,10 +189,39 @@ The `BytePtr` class we saw earlier and the other pointer classes in `org.robovm.
 IntPtr myInts = Struct.allocate(IntPtr.class, 100);
 ```
 
-## Callbacks
-
 ## Enums
 
-## Bit fields
+Simple C enums are mapped using Java `Enum` types which implement the bro `ValuedEnum` interface. Here's an example:
+
+```c
+enum {
+   NSTextAlignmentLeft      = 0,
+   NSTextAlignmentCenter    = 1,
+   NSTextAlignmentRight     = 2,
+   NSTextAlignmentJustified = 3,
+   NSTextAlignmentNatural   = 4,
+};
+```
+
+```java
+import org.robovm.rt.bro.ValuedEnum;
+
+public enum NSTextAlignment implements ValuedEnum {
+    Left(0),
+    Center(1),
+    Right(2),
+    Justified(3),
+    Natural(4);
+
+    private final int n;
+
+    private NSTextAlignment(int n) { this.n = n; }
+    public int value() { return n; }
+}
+```
+
+## Bitmasks
+
+## Callback methods
 
 ## Mapping custom types
