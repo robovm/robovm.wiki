@@ -193,6 +193,7 @@ IntPtr myInts = Struct.allocate(IntPtr.class, 100);
 
 Simple C enums are mapped using Java `Enum` types which implement the bro `ValuedEnum` interface. Here's an example:
 
+C:
 ```c
 enum {
    NSTextAlignmentLeft      = 0,
@@ -203,6 +204,7 @@ enum {
 };
 ```
 
+Java:
 ```java
 import org.robovm.rt.bro.ValuedEnum;
 
