@@ -94,6 +94,35 @@ An executable produced with RoboVM can be controlled from the command line using
 * `-rvm:MainClass`  
   Sets the main class to be launched if no main class was specified when the executable was compiled.
 
+## Running the tests
+
+NOTE: All tests use the `$ROBOVM_DEV_ROOT` environment variable. A successful build of the vm and the Maven modules must be carried out first.
+
+### dalvik tests
+
+The tests in `tests/dalvik` have been ported from Android's `dalvik/tests` path. To run them do:
+```
+$ cd tests/dalvik
+$ ./run-all-test --host
+```
+
+### drlvm tests
+
+The tests in `tests/drlvm` have been taken from the DRLVM VM used by the Apache Harmony project. It contains a large number of tests that tests a VM on a very low level. Because of the size the actual tests live in a separate GitHub repo (https://github.com/robovm/drlvm-vts-bundle) which is included as a git submodule. Here's how to run those tests:
+```
+$ git submodule init
+$ git submodule update
+$ cd tests/drlvm/drlvm-vts-bundle/vts/vm/build/
+$ ant setup
+$ ant build-vts
+$ ant run tests
+```
+
+Only the last line is usually necessary to rerun the tests. A single executable containing all test classes will be built on the first test run and cached in `/tmp/robovm-vts.$ARCH` (most likely `/tmp/robovm-vts.auto`). It will not be rebuilt if it already exists. To cleanup before a new test run do:
+```
+$ rm -rf /tmp/robovm-vts.*
+```
+
 ## Working with the code in Eclipse
 
 TBW
