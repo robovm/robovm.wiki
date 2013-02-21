@@ -70,7 +70,7 @@ TBW
 
 When developing RoboVM it is convenient to be able to run the compiler and link against the vm core libraries and runtime classes without creating a distribution package first. The `bin/robovm` script and the compiler code look for the `$ROBOVM_DEV_ROOT` environment variable when determining how to launch the compiler and what to link against. 
 
-If `$ROBOVM_DEV_ROOT` is set `bin/robovm` will use the compiler matching `$ROBOVM_DEV_ROOT/compiler/target/robovm-compiler-*.jar` and the compiler will link against the vm core libraries in `vm/target/binaries/` and use the runtime classes in `$ROBOVM_DEV_ROOT/rt/target/classes`.
+If `$ROBOVM_DEV_ROOT` is set `bin/robovm` will use the compiler matching `$ROBOVM_DEV_ROOT/compiler/target/robovm-compiler-*.jar` and the compiler will link against the vm core libraries in `vm/target/binaries/` and use the runtime classes in `$ROBOVM_DEV_ROOT/rt/target/robovm-rt-<version>.jar`.
 
 ## Debugging the vm core libraries
 
