@@ -59,7 +59,7 @@ to `rsync` the files in `vm/target/binaries/` with `vm/binaries/`. Only the rele
 
 The rest of RoboVM is built using Maven. In the root of the checked out repository:
 ```
-$ mvn -DskipTests=true clean install
+$ mvn clean install
 ```
 
 ## Source code layout
@@ -103,7 +103,7 @@ NOTE: All tests use the `$ROBOVM_DEV_ROOT` environment variable. A successful bu
 The tests in `tests/dalvik` have been ported from Android's `dalvik/tests` path. To run them do:
 ```
 $ cd tests/dalvik
-$ ./run-all-test --host
+$ ./run-all-tests --host
 ```
 
 ### drlvm tests
@@ -115,7 +115,7 @@ $ git submodule update
 $ cd tests/drlvm/drlvm-vts-bundle/vts/vm/build/
 $ ant setup
 $ ant build-vts
-$ ant run tests
+$ ant run-tests
 ```
 
 Only the last line is usually necessary to rerun the tests. A single executable containing all test classes will be built on the first test run and cached in `/tmp/robovm-vts.$ARCH` (most likely `/tmp/robovm-vts.auto`). It will not be rebuilt if it already exists. To cleanup before a new test run do:
