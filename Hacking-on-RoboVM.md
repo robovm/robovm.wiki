@@ -13,12 +13,12 @@ In order to get the source code and build RoboVM you will need the following too
 **Mac OS X**
 
 Download and install Java SE JDK 7 from Oracle. Make sure `$JAVA_HOME` is set properly by adding
-```
-export JAVA_HOME=$(/usr/libexec/java_home)
+```bash
+$ export JAVA_HOME=$(/usr/libexec/java_home)
 ```
 to ~/.profile.
 
-Install [Xcode 4.5.2 from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). It includes clang and git. Once installed start Xcode and install the _Command Line Tools_ component from the _Downloads_ section under the _Xcode → Preferences..._ menu.
+Install [Xcode 4.6.2 from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). It includes clang and git. Once installed start Xcode and install the _Command Line Tools_ component from the _Downloads_ section under the _Xcode → Preferences..._ menu.
 
 Download and install CMake.
 
@@ -27,12 +27,12 @@ Get Maven from the URL above and install it.
 **Ubuntu 12.04 (AMD64)**
 
 Most of the required tools are available in the standard Ubuntu repositories:
-```
+```bash
 $ sudo apt-get install build-essential gcc-multilib git openjdk-7-jdk maven
 ```
 
 The cmake version in Ubuntu 12.04 is too old so we use the version from Ubuntu 12.10:
-```
+```bash
 $ wget http://us.archive.ubuntu.com/ubuntu/pool/main/c/cmake/cmake_2.8.9-0ubuntu1_amd64.deb
 $ wget http://us.archive.ubuntu.com/ubuntu/pool/main/c/cmake/cmake-data_2.8.9-0ubuntu1_all.deb
 $ sudo dpkg -i cmake*.deb
@@ -41,16 +41,16 @@ $ sudo dpkg -i cmake*.deb
 ### Building the vm core libraries
 
 The code of the vm core libraries is in the `vm/` folder in the repository. To start a build run 
-```
+```bash
 $ vm/build.sh
 ```
 By default this script will build both debug and release builds for all architectures that can be built on your host machine. There are few command line options to control the build type and targets to build for. For help run:
-```
+```bash
 $ vm/build.sh --help
 ```
 
 The build script installs the static library files produced by the build to `vm/target/binaries/`. If you've made a change to the vm code that you want to check in to the Git repository or want to use in a RoboVM distribution the libraries you've built have to be copied to `vm/binaries/`. Run
-```
+```bash
 $ vm/copy-binaries.sh
 ```
 to `rsync` the files in `vm/target/binaries/` with `vm/binaries/`. Only the release files will be synced.
@@ -58,7 +58,7 @@ to `rsync` the files in `vm/target/binaries/` with `vm/binaries/`. Only the rele
 ### Building the other components
 
 The rest of RoboVM is built using Maven. In the root of the checked out repository:
-```
+```bash
 $ mvn clean install
 ```
 
@@ -75,7 +75,7 @@ If `$ROBOVM_DEV_ROOT` is set `bin/robovm` will use the compiler matching `$ROBOV
 ## Debugging the vm core libraries
 
 If you're hacking on the vm code it is often necessary to debug that code. First you have to build debug versions of the vm core libraries as described above. You can then build and debug an executable linked against the debug version of the libraries using:
-```
+```bash
 $ export ROBOVM_DEV_ROOT=/path/to/checked/out/repository 
 $ $ROBOVM_DEV_ROOT/robovm -cp ... -verbose -use-debug-libs -d /tmp/foo org.my.main.Class
 $ gdb /tmp/foo/org.my.main.Class
@@ -101,7 +101,7 @@ NOTE: All tests use the `$ROBOVM_DEV_ROOT` environment variable. A successful bu
 ### dalvik tests
 
 The tests in `tests/dalvik` have been ported from Android's `dalvik/tests` path. To run them do:
-```
+```bash
 $ cd tests/dalvik
 $ ./run-all-tests --host
 ```
@@ -109,7 +109,7 @@ $ ./run-all-tests --host
 ### drlvm tests
 
 The tests in `tests/drlvm` have been taken from the DRLVM VM used by the Apache Harmony project. It contains a large number of tests that tests a VM on a very low level. Because of the size the actual tests live in a separate GitHub repo (https://github.com/robovm/drlvm-vts-bundle) which is included as a git submodule. Here's how to run those tests:
-```
+```bash
 $ git submodule init
 $ git submodule update
 $ cd tests/drlvm/drlvm-vts-bundle/vts/vm/build/
@@ -119,7 +119,7 @@ $ ant run-tests
 ```
 
 Only the last line is usually necessary to rerun the tests. A single executable containing all test classes will be built on the first test run and cached in `/tmp/robovm-vts.$ARCH` (most likely `/tmp/robovm-vts.auto`). It will not be rebuilt if it already exists. To cleanup before a new test run do:
-```
+```bash
 $ rm -rf /tmp/robovm-vts.*
 ```
 
