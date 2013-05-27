@@ -28,7 +28,7 @@ Get Maven from the URL above and install it.
 
 Most of the required tools are available in the standard Ubuntu repositories:
 ```bash
-$ sudo apt-get install build-essential gcc-multilib git openjdk-7-jdk maven
+$ sudo apt-get install build-essential g++-multilib git openjdk-7-jdk maven
 ```
 
 The cmake version in Ubuntu 12.04 is too old so we use the version from Ubuntu 12.10:
