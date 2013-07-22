@@ -1,5 +1,5 @@
 ```
 mvn release:clean
 mvn -Dgpg.keyname=<key> release:prepare
-mvn release:perform
+mvn -Dgpg.keyname=<key> release:perform
 ```
