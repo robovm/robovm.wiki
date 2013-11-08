@@ -18,7 +18,7 @@ $ export JAVA_HOME=$(/usr/libexec/java_home)
 ```
 to ~/.profile.
 
-Install [Xcode 4.6.2 from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). It includes clang and git. Once installed start Xcode and install the _Command Line Tools_ component from the _Downloads_ section under the _Xcode → Preferences..._ menu.
+Install [Xcode 5.0.1 from the Mac App Store](https://itunes.apple.com/us/app/xcode/id497799835?mt=12). It includes clang and git. Once installed start Xcode and agree to the Xcode terms.
 
 Download and install CMake.
 
