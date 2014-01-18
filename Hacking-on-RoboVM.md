@@ -7,7 +7,7 @@ In order to get the source code and build RoboVM you will need the following too
 * [Git](http://git-scm.com)
 * [CMake](http://www.cmake.org) 2.8.8 or newer
 * Java JDK 6 or newer - [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or [OpenJDK](http://openjdk.java.net) should work
-* [Maven 3](http://maven.apache.org)
+* [Maven 3.0.5](http://maven.apache.org)
 * C/C++ compiler - GCC on Linux, clang on Mac OS X
 
 **Mac OS X**
