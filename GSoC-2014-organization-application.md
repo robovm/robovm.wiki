@@ -1,0 +1,37 @@
+**Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?***
+
+We're a young open-source project and with GSoC we would like to kickstart the community contributions.
+
+**How many potential mentors do you have for this year's program? What criteria did you use to select them?***
+
+So far we have one mentor for this year's program. Niklas is the founder of the RoboVM open-source project, knows it inside out and works on it full-time. We also have one backup mentor which will step in and keep things running in the unlikely event that something should happen to Niklas.
+
+When selecting mentors we are looking for developers who have shown an ongoing interest in the project and have contributed to it in various ways. Furthermore, mentors should know their way around the RoboVM source code and the build system.
+
+**What is your plan for dealing with disappearing students?***
+
+Contact information will be required from all participating students. Students will be required to report back to their mentor at least once a week. We will encourage frequent code pushes to ensure that no work is lost should the student disappear indefinitely. We will also require that the work is documented continuously to make it easy for someone else to pick up the work if the student should disappear. We will make it clear from the start that disappearing student will not pass the midterm or final evaluation.
+
+**What is your plan for dealing with disappearing mentors?***
+
+The mentor will be required to report to the backup once a week. As much as possible of the mentor-student communication will be carried out in public channels to make it easier for the backup to follow the progress of the work and be kept up to date.
+
+**What steps will you take to encourage students to interact with your project's community before and during the program?***
+
+We'll try to use public and open communication channels as much as possible (IRC, the RoboVM Google Group, etc) so that the community can follow the work and interact with the student and vice versa.
+
+**What will you do to encourage your accepted students to stick with the project after Google Summer of Code concludes?***
+
+Make a good impression. Trying to be a good mentor, make sure the students feel that their work is appreciated and useful.
+
+**Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.**
+
+MacPorts (landonf@macports.org)
+
+**Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.**
+
+**If you chose "veteran" in the organization profile dropdown, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.**
+
+**If you are a new organization, have you applied in the past? If so, for what year(s)?**
+
+**Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?**
