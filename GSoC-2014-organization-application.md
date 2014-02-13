@@ -24,16 +24,20 @@ The weekly student-mentor reports will be published on our wiki for the communit
 
 **What will you do to encourage your accepted students to stick with the project after Google Summer of Code concludes?***
 
-Make a good impression. Trying to be a good mentor, make sure the students feel that their work is appreciated and useful.
+We will try to make the students feel as part of the community and as equal developers, rather than students on summer job. Each student will have write access to the source code repository and we will not revoke this access if they continue to show some interest in the project.
+
+All of our project ideas are features that would be very beneficial to the RoboVM project and when finished they will go straight into the product. Seeing your work actually being used, we believe, is a great incentive for a student to stick with the project and contribute in the future.
 
 **Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.**
 
-MacPorts (landonf@macports.org)
+MacPorts (landonf(at)macports.org)
 
 **Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.**
 
 **If you chose "veteran" in the organization profile dropdown, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.**
 
 **If you are a new organization, have you applied in the past? If so, for what year(s)?**
+
+We have not applied in the past.
 
 **Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?**
