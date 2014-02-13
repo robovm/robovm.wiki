@@ -18,7 +18,9 @@ The mentor will be required to report to the backup once a week. As much as poss
 
 **What steps will you take to encourage students to interact with your project's community before and during the program?***
 
-We'll try to use public and open communication channels as much as possible (IRC, the RoboVM Google Group, etc) so that the community can follow the work and interact with the student and vice versa.
+Applying students will be required to make some small code contribution, fixing a bug or implementing a small new feature, as part of the application process. This should get them somewhat familiar with the code and make them interact with the community even before the program starts.
+
+The weekly student-mentor reports will be published on our wiki for the community to comment. Less formal student-mentor interaction will be carried out in public channels as much as possible (IRC, the RoboVM Google Group, etc) to engage the community. The student will be granted access to the code repository and will be encouraged to push code often so that the community can follow the progress of the work and comment.
 
 **What will you do to encourage your accepted students to stick with the project after Google Summer of Code concludes?***
 
