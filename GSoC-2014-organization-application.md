@@ -1,16 +1,16 @@
 **Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?***
 
-We're a young open-source project and with GSoC we would like to kickstart the community contributions.
+We're a young open-source project and with GSoC we would like to kickstart the community contributions. We have several challenging student project ideas that we believe would be of interest and which would also be extremely beneficial to the RoboVM project. E.g. during 2014 we would like to to add support for the new Java 8 lambda language feature to RoboVM and port over the new APIs introduced in Java 8 from the OpenJDK project. These are additions that are suitable for a student and would benefit the RoboVM open-source project immensely.
 
 **How many potential mentors do you have for this year's program? What criteria did you use to select them?***
 
 So far we have one mentor for this year's program. Niklas is the founder of the RoboVM open-source project, knows it inside out and works on it full-time. We also have one backup mentor which will step in and keep things running in the unlikely event that something should happen to Niklas.
 
-When selecting mentors we are looking for developers who have shown an ongoing interest in the project and have contributed to it in various ways. Furthermore, mentors should know their way around the RoboVM source code and the build system.
+When selecting mentors we are looking for developers who have shown an ongoing interest in the project and who have made significant contributions to it in. Furthermore, mentors should know their way around the RoboVM source code and the build system.
 
 **What is your plan for dealing with disappearing students?***
 
-Contact information will be required from all participating students. Students will be required to report back to their mentor at least once a week. We will encourage frequent code pushes to ensure that no work is lost should the student disappear indefinitely. We will also require that the work is documented continuously to make it easy for someone else to pick up the work if the student should disappear. We will make it clear from the start that disappearing student will not pass the midterm or final evaluation.
+Detailed contact information will be required from all participating students. Students will be required to report back to their mentor at least once a week. We will encourage frequent code pushes to ensure that no work is lost should the student disappear indefinitely. We will also require that the work is documented continuously to make it easy for someone else to pick up the work if the student should disappear. We will make it clear from the start that disappearing student will not pass the midterm or final evaluation.
 
 **What is your plan for dealing with disappearing mentors?***
 
