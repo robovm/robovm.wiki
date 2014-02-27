@@ -1,1 +1,0 @@
-Instead of being a straight port we will try to Javafy the names of methods and properties in the Cocoa and CocoaTouch bindings.
