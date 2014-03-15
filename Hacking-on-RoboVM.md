@@ -62,6 +62,21 @@ The rest of RoboVM is built using Maven. In the root of the checked out reposito
 $ mvn clean install
 ```
 
+If you see errors such as:
+```
+org.robovm.libimobiledevice.AfcClientTest  Time elapsed: 0 sec  <<< ERROR!
+org.robovm.libimobiledevice.LibIMobileDeviceException: LOCKDOWN_E_PASSWORD_PROTECTED
+	at org.robovm.libimobiledevice.LockdowndClient.checkResult(LockdowndClient.java:148)
+	at org.robovm.libimobiledevice.LockdowndClient.<init>(LockdowndClient.java:58)
+	at org.robovm.libimobiledevice.AfcClientTest.beforeClass(AfcClientTest.java:57)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:57)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:606)
+```
+make sure you do not have an iOS device connected that has **not** been provisioned for development.
+
+
 ## Source code layout
 
 TBW
