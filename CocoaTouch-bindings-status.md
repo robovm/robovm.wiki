@@ -1,4 +1,4 @@
-This page is used to track the status of the bindings for the CocoaTouch framework bindings.
+This page is used to track the status of the bindings for the CocoaTouch framework bindings. [Apple's documentation site](https://developer.apple.com/library/ios/documentation/miscellaneous/conceptual/iphoneostechoverview/iPhoneOSFrameworks/iPhoneOSFrameworks.html) has a list of all frameworks available in iOS.
 
 | Framework               | Version | Prefix     | Status    |
 | ----------------------- | ------- | ---------- | --------- |
