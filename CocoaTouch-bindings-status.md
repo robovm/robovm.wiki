@@ -42,7 +42,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | MediaToolbox            | 6.0     | MT         |           |
 | MessageUI               | 3.0     | MF         | Done      |
 | MobileCoreServices      | 3.0     | UT         |           |
-| MultipeerConnectivity   | 7.0     | MC         |           |
+| MultipeerConnectivity   | 7.0     | MC         | Needs cleanup |
 | NewsstandKit            | 5.0     | NK         | Done      |
 | OpenAL                  | 2.0     | AL         |           |
 | OpenGLES                | 2.0     | EAGL,GL    | Needs cleanup |
