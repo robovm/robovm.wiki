@@ -29,7 +29,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | EventKitUI              | 4.0     | EK         |           |
 | ExternalAccessory       | 3.0     | EA         | Done      |
 | Foundation              | 2.0     | NS         | Needs cleanup |
-| GameController          | 7.0     | GC         |           |
+| GameController          | 7.0     | GC         | Needs cleanup |
 | GameKit                 | 3.0     | GK         | Needs cleanup |
 | GLKit                   | 5.0     | GLK        | Needs cleanup |
 | GSS                     | 5.0     | gss        |           |
