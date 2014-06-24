@@ -27,7 +27,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CoreVideo               | 4.0     | CV         |           |
 | EventKit                | 4.0     | EK         |           |
 | EventKitUI              | 4.0     | EK         |           |
-| ExternalAccessory       | 3.0     | EA         |           |
+| ExternalAccessory       | 3.0     | EA         | Done      |
 | Foundation              | 2.0     | NS         | Needs cleanup |
 | GameController          | 7.0     | GC         |           |
 | GameKit                 | 3.0     | GK         | Needs cleanup |
