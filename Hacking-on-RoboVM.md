@@ -6,8 +6,8 @@ In order to get the source code and build RoboVM you will need the following too
 
 * [Git](http://git-scm.com)
 * [CMake](http://www.cmake.org) 2.8.8 or newer
-* Java JDK 6 or newer - [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or [OpenJDK](http://openjdk.java.net) should work
-* [Maven 3.0.5](http://maven.apache.org)
+* Java JDK 7 or newer - [Oracle's JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) or [OpenJDK](http://openjdk.java.net) should work
+* [Maven 3.x](http://maven.apache.org)
 * C/C++ compiler - GCC on Linux, clang on Mac OS X
 
 **Mac OS X**
@@ -26,9 +26,18 @@ Get Maven from the URL above and install it.
 
 **Ubuntu 12.04 (AMD64)**
 
-Most of the required tools are available in the standard Ubuntu repositories:
+Install GCC 4.7 and set it as default:
 ```bash
-$ sudo apt-get install build-essential g++-multilib git openjdk-7-jdk maven
+$ sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+$ sudo apt-get update
+$ sudo apt-get install gcc-4.7 g++-4.7 gcc-4.7-multilib g++-4.7-multilib
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.7 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7
+$ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.6
+```
+
+Install other required tools:
+```bash
+$ sudo apt-get install build-essential git openjdk-7-jdk maven libcap-dev
 ```
 
 The cmake version in Ubuntu 12.04 is too old so we use the version from Ubuntu 12.10:
