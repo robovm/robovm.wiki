@@ -36,7 +36,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | iAd                     | 4.0     | AD         |           |
 | ImageIO                 | 4.0     | CG         |           |
 | JavaScriptCore          | 7.0     | JS         |           |
-| MapKit                  | 3.0     | MK         |           |
+| MapKit                  | 3.0     | MK         | Done      |
 | MediaAccessibility      | 7.0     | MA         |           |
 | MediaPlayer             | 2.0     | MP         | Done      |
 | MediaToolbox            | 6.0     | MT         |           |
