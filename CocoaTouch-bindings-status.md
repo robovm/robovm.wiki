@@ -1,59 +1,59 @@
 This page is used to track the status of the bindings for the CocoaTouch framework bindings. [Apple's documentation site](https://developer.apple.com/library/ios/documentation/miscellaneous/conceptual/iphoneostechoverview/iPhoneOSFrameworks/iPhoneOSFrameworks.html) has a list of all frameworks available in iOS.
 
-| Framework               | Version | Prefix     | Status    |
-| ----------------------- | ------- | ---------- | --------- |
-| Accelerate              | 4.0     | cblas,vDSP |           |
-| Accounts                | 5.0     | AC         | Done      |
-| AddressBook             | 2.0     | AB         |           |
-| AddressBookUI           | 2.0     | AB         |           |
-| AdSupport               | 6.0     | AS         | Done      |
-| AssetsLibrary           | 4.0     | AL         | Done      |
-| AudioToolbox            | 2.0     | AU,Audio   |           |
-| AudioUnit               | 2.0     | AU,Audio   |           |
-| AVFoundation            | 2.2     | AV         |           |
-| CFNetwork               | 2.0     | CF         |           |
-| CoreAudio               | 2.0     | Audio      |           |
-| CoreBluetooth           | 5.0     | CB         |           |
-| CoreData                | 3.0     | NS         | Needs cleanup |
-| CoreFoundation          | 2.0     | CF         | Needs cleanup |
-| CoreGraphics            | 2.0     | CG         | Needs cleanup |
-| CoreImage               | 5.0     | CI         | Needs cleanup |
-| CoreLocation            | 2.0     | CL         | Done      |
-| CoreMedia               | 4.0     | CM         |           |
-| CoreMIDI                | 4.2     | MIDI       |           |
-| CoreMotion              | 4.0     | CM         |           |
-| CoreTelephony           | 4.0     | CT         |           |
-| CoreText                | 3.2     | CT         |           |
-| CoreVideo               | 4.0     | CV         |           |
-| EventKit                | 4.0     | EK         |           |
-| EventKitUI              | 4.0     | EK         |           |
-| ExternalAccessory       | 3.0     | EA         | Done      |
-| Foundation              | 2.0     | NS         | Needs cleanup |
-| GameController          | 7.0     | GC         | Done      |
-| GameKit                 | 3.0     | GK         | Done      |
-| GLKit                   | 5.0     | GLK        | Needs cleanup |
-| GSS                     | 5.0     | gss        |           |
-| iAd                     | 4.0     | AD         |           |
-| ImageIO                 | 4.0     | CG         |           |
-| JavaScriptCore          | 7.0     | JS         |           |
-| MapKit                  | 3.0     | MK         | Done      |
-| MediaAccessibility      | 7.0     | MA         |           |
-| MediaPlayer             | 2.0     | MP         | Done      |
-| MediaToolbox            | 6.0     | MT         |           |
-| MessageUI               | 3.0     | MF         | Done      |
-| MobileCoreServices      | 3.0     | UT         |           |
-| MultipeerConnectivity   | 7.0     | MC         | Done      |
-| NewsstandKit            | 5.0     | NK         | Done      |
-| OpenAL                  | 2.0     | AL         |           |
-| OpenGLES                | 2.0     | EAGL,GL    | Needs cleanup |
-| PassKit                 | 6.0     | PK         | Done      |
-| QuartzCore              | 2.0     | CA         | Needs cleanup |
-| QuickLook               | 4.0     | QL         | Done      |
-| SafariServices          | 7.0     | SS         | Done      |
-| Security                | 2.0     | CSSM,Sec   | Needs cleanup |
-| Social                  | 6.0     | SL         | Done      |
-| SpriteKit               | 7.0     | SK         |           |
-| StoreKit                | 3.0     | SK         | Done      |
-| SystemConfiguration     | 2.0     | SC         |           |
-| Twitter                 | 5.0     | TW         | Done      |
-| UIKit                   | 2.0     | UI         | Done      |
+| Framework               | Lang | Version | Prefix     | Status    |
+| ----------------------- | ---- | ------- | ---------- | --------- |
+| Accelerate              | C    | 4.0     | cblas,vDSP |           |
+| Accounts                | ObjC | 5.0     | AC         | Done      |
+| AddressBook             | C    | 2.0     | AB         |           |
+| AddressBookUI           | ObjC | 2.0     | AB         |           |
+| AdSupport               | ObjC | 6.0     | AS         | Done      |
+| AssetsLibrary           | ObjC | 4.0     | AL         | Done      |
+| AudioToolbox            | C    | 2.0     | AU,Audio   |           |
+| AudioUnit               | C    | 2.0     | AU,Audio   |           |
+| AVFoundation            | ObjC | 2.2     | AV         |           |
+| CFNetwork               | C    | 2.0     | CF         |           |
+| CoreAudio               | C    | 2.0     | Audio      |           |
+| CoreBluetooth           | ObjC | 5.0     | CB         |           |
+| CoreData                | ObjC | 3.0     | NS         | Needs cleanup |
+| CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |
+| CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |
+| CoreImage               | ObjC | 5.0     | CI         | Needs cleanup |
+| CoreLocation            | ObjC | 2.0     | CL         | Done      |
+| CoreMedia               | C    | 4.0     | CM         |           |
+| CoreMIDI                | ObjC | 4.2     | MIDI       |           |
+| CoreMotion              | ObjC | 4.0     | CM         |           |
+| CoreTelephony           | ObjC | 4.0     | CT         |           | 
+| CoreText                | C    | 3.2     | CT         |           |
+| CoreVideo               | C    | 4.0     | CV         |           |
+| EventKit                | ObjC | 4.0     | EK         |           |
+| EventKitUI              | ObjC | 4.0     | EK         |           |
+| ExternalAccessory       | ObjC | 3.0     | EA         | Done      |
+| Foundation              | ObjC | 2.0     | NS         | Needs cleanup |
+| GameController          | ObjC | 7.0     | GC         | Done      |
+| GameKit                 | ObjC | 3.0     | GK         | Done      |
+| GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |
+| GSS                     | ? | 5.0     | gss        |           |
+| iAd                     | ObjC | 4.0     | AD         |           |
+| ImageIO                 | C    | 4.0     | CG         |           |
+| JavaScriptCore          | C    | 7.0     | JS         |           |
+| MapKit                  | ObjC | 3.0     | MK         | Done      |
+| MediaAccessibility      | C    | 7.0     | MA         |           |
+| MediaPlayer             | ObjC | 2.0     | MP         | Done      |
+| MediaToolbox            | ? | 6.0     | MT         |           |
+| MessageUI               | ObjC | 3.0     | MF         | Done      |
+| MobileCoreServices      | ? | 3.0     | UT         |           |
+| MultipeerConnectivity   | ObjC | 7.0     | MC         | Done      |
+| NewsstandKit            | ObjC | 5.0     | NK         | Done      |
+| OpenAL                  | C    | 2.0     | AL         |           |
+| OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |
+| PassKit                 | ObjC | 6.0     | PK         | Done      |
+| QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |
+| QuickLook               | ObjC | 4.0     | QL         | Done      |
+| SafariServices          | ObjC | 7.0     | SS         | Done      |
+| Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
+| Social                  | ObjC | 6.0     | SL         | Done      |
+| SpriteKit               | ObjC | 7.0     | SK         |           |
+| StoreKit                | ObjC | 3.0     | SK         | Done      |
+| SystemConfiguration     | C    | 2.0     | SC         |           |
+| Twitter                 | ObjC | 5.0     | TW         | Done      |
+| UIKit                   | ObjC | 2.0     | UI         | Done      |
