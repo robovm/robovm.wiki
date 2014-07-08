@@ -32,14 +32,14 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | GameController          | ObjC | 7.0     | GC         | Done      |
 | GameKit                 | ObjC | 3.0     | GK         | Done      |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |
-| GSS                     | ?    | 5.0     | gss        |           |
+| GSS                     | C    | 5.0     | gss        |           |
 | iAd                     | ObjC | 4.0     | AD         |           |
 | ImageIO                 | C    | 4.0     | CG         |           |
 | JavaScriptCore          | C    | 7.0     | JS         |           |
 | MapKit                  | ObjC | 3.0     | MK         | Done      |
 | MediaAccessibility      | C    | 7.0     | MA         |           |
 | MediaPlayer             | ObjC | 2.0     | MP         | Done      |
-| MediaToolbox            | ?    | 6.0     | MT         |           |
+| MediaToolbox            | C    | 6.0     | MT         |           |
 | MessageUI               | ObjC | 3.0     | MF         | Done      |
 | MobileCoreServices      | C    | 3.0     | UT         |           |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done      |
