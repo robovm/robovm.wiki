@@ -12,19 +12,19 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AudioUnit               | C    | 2.0     | AU,Audio   |           |
 | AVFoundation            | ObjC | 2.2     | AV         |           |
 | CFNetwork               | C    | 2.0     | CF         |           |
-| CoreAudio               | C    | 2.0     | Audio      |           |
+| CoreAudio               | C    | 2.0     | Audio      | Done      |
 | CoreBluetooth           | ObjC | 5.0     | CB         |           |
 | CoreData                | ObjC | 3.0     | NS         | Needs cleanup |
 | CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |
 | CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |
 | CoreImage               | ObjC | 5.0     | CI         | Needs cleanup |
 | CoreLocation            | ObjC | 2.0     | CL         | Done      |
-| CoreMedia               | C    | 4.0     | CM         |           |
+| CoreMedia               | C    | 4.0     | CM         | Needs cleanup |
 | CoreMIDI                | ObjC | 4.2     | MIDI       |           |
 | CoreMotion              | ObjC | 4.0     | CM         |           |
 | CoreTelephony           | ObjC | 4.0     | CT         |           | 
 | CoreText                | C    | 3.2     | CT         |           |
-| CoreVideo               | C    | 4.0     | CV         |           |
+| CoreVideo               | C    | 4.0     | CV         | Needs cleanup |
 | EventKit                | ObjC | 4.0     | EK         |           |
 | EventKitUI              | ObjC | 4.0     | EK         |           |
 | ExternalAccessory       | ObjC | 3.0     | EA         | Done      |
