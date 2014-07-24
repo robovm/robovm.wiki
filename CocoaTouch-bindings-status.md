@@ -45,9 +45,9 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done      |
 | NewsstandKit            | ObjC | 5.0     | NK         | Done      |
 | OpenAL                  | C    | 2.0     | AL         |           |
-| OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |
+| OpenGLES                | ObjC | 2.0     | EAGL,GL    | Done      |
 | PassKit                 | ObjC | 6.0     | PK         | Done      |
-| QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |
+| QuartzCore              | ObjC | 2.0     | CA         | Done      |
 | QuickLook               | ObjC | 4.0     | QL         | Done      |
 | SafariServices          | ObjC | 7.0     | SS         | Done      |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
