@@ -4,8 +4,8 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | ----------------------- | ---- | ------- | ---------- | --------- |
 | Accelerate              | C    | 4.0     | cblas,vDSP |           |
 | Accounts                | ObjC | 5.0     | AC         | Done      |
-| AddressBook             | C    | 2.0     | AB         |           |
-| AddressBookUI           | ObjC | 2.0     | AB         |           |
+| AddressBook             | C    | 2.0     | AB         | Done      |
+| AddressBookUI           | ObjC | 2.0     | AB         | Done      |
 | AdSupport               | ObjC | 6.0     | AS         | Done      |
 | AssetsLibrary           | ObjC | 4.0     | AL         | Done      |
 | AudioToolbox            | C    | 2.0     | AU,Audio   |           |
@@ -33,7 +33,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | GameKit                 | ObjC | 3.0     | GK         | Done      |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |
 | GSS                     | C    | 5.0     | gss        |           |
-| iAd                     | ObjC | 4.0     | AD         |           |
+| iAd                     | ObjC | 4.0     | AD         | Done      |
 | ImageIO                 | C    | 4.0     | CG         |           |
 | JavaScriptCore          | C    | 7.0     | JS         |           |
 | MapKit                  | ObjC | 3.0     | MK         | Done      |
