@@ -33,5 +33,5 @@ symbolicatecrash "MyApp 2014-02-13 07-15.crash" path/to/eclipse/workspace/.metad
 You can output the symbolicated crash report by piping it with the `>` operator as follows:
 
 ```Shell
-symbolicatecrash "MyApp 2014-02-13 07-15.crash" path/to/eclipse/workspace/.metadata/.plugins/org.robovm.eclipse.ui/build/MyApp/MyApp/ios/thumbv7/MyApp.app
+symbolicatecrash "MyApp 2014-02-13 07-15.crash" path/to/eclipse/workspace/.metadata/.plugins/org.robovm.eclipse.ui/build/MyApp/MyApp/ios/thumbv7/MyApp.app > "MyApp 2014-02-13 07-15-symbolicated.crash"
 ```
