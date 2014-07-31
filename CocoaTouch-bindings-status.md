@@ -52,7 +52,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | SafariServices          | ObjC | 7.0     | SS         | Done      |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
 | Social                  | ObjC | 6.0     | SL         | Done      |
-| SpriteKit               | ObjC | 7.0     | SK         |           |
+| SpriteKit               | ObjC | 7.0     | SK         | Done      |
 | StoreKit                | ObjC | 3.0     | SK         | Done      |
 | SystemConfiguration     | C    | 2.0     | SC         |           |
 | Twitter                 | ObjC | 5.0     | TW         | Done      |
