@@ -39,7 +39,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | MapKit                  | ObjC | 3.0     | MK         | Done      |
 | MediaAccessibility      | C    | 7.0     | MA         |           |
 | MediaPlayer             | ObjC | 2.0     | MP         | Done      |
-| MediaToolbox            | C    | 6.0     | MT         |           |
+| MediaToolbox            | C    | 6.0     | MT         | Done      |
 | MessageUI               | ObjC | 3.0     | MF         | Done      |
 | MobileCoreServices      | C    | 3.0     | UT         |           |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done      |
