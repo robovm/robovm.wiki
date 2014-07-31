@@ -8,7 +8,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AddressBookUI           | ObjC | 2.0     | AB         | Done      |
 | AdSupport               | ObjC | 6.0     | AS         | Done      |
 | AssetsLibrary           | ObjC | 4.0     | AL         | Done      |
-| AudioToolbox            | C    | 2.0     | AU,Audio   |           |
+| AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |
 | AudioUnit               | C    | 2.0     | AU,Audio   |           |
 | AVFoundation            | ObjC | 2.2     | AV         | Done      |
 | CFNetwork               | C    | 2.0     | CF         |           |
@@ -39,7 +39,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | MapKit                  | ObjC | 3.0     | MK         | Done      |
 | MediaAccessibility      | C    | 7.0     | MA         |           |
 | MediaPlayer             | ObjC | 2.0     | MP         | Done      |
-| MediaToolbox            | C    | 6.0     | MT         | Done      |
+| MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |
 | MessageUI               | ObjC | 3.0     | MF         | Done      |
 | MobileCoreServices      | C    | 3.0     | UT         |           |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done      |
