@@ -10,7 +10,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AssetsLibrary           | ObjC | 4.0     | AL         | Done      |
 | AudioToolbox            | C    | 2.0     | AU,Audio   |           |
 | AudioUnit               | C    | 2.0     | AU,Audio   |           |
-| AVFoundation            | ObjC | 2.2     | AV         |           |
+| AVFoundation            | ObjC | 2.2     | AV         | Done      |
 | CFNetwork               | C    | 2.0     | CF         |           |
 | CoreAudio               | C    | 2.0     | Audio      | Done      |
 | CoreBluetooth           | ObjC | 5.0     | CB         |           |
