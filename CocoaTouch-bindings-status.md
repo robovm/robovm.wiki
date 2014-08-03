@@ -25,8 +25,8 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CoreTelephony           | ObjC | 4.0     | CT         |           | 
 | CoreText                | C    | 3.2     | CT         |           |
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |
-| EventKit                | ObjC | 4.0     | EK         |           |
-| EventKitUI              | ObjC | 4.0     | EK         |           |
+| EventKit                | ObjC | 4.0     | EK         | Done      |
+| EventKitUI              | ObjC | 4.0     | EK         | Done      |
 | ExternalAccessory       | ObjC | 3.0     | EA         | Done      |
 | Foundation              | ObjC | 2.0     | NS         | Needs cleanup |
 | GameController          | ObjC | 7.0     | GC         | Done      |
