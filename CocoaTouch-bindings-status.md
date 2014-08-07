@@ -13,7 +13,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AVFoundation            | ObjC | 2.2     | AV         | Done      |
 | CFNetwork               | C    | 2.0     | CF         |           |
 | CoreAudio               | C    | 2.0     | Audio      | Done      |
-| CoreBluetooth           | ObjC | 5.0     | CB         |           |
+| CoreBluetooth           | ObjC | 5.0     | CB         | Done      |
 | CoreData                | ObjC | 3.0     | NS         | Needs cleanup |
 | CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |
 | CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |
@@ -21,7 +21,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CoreLocation            | ObjC | 2.0     | CL         | Done      |
 | CoreMedia               | C    | 4.0     | CM         | Needs cleanup |
 | CoreMIDI                | ObjC | 4.2     | MIDI       |           |
-| CoreMotion              | ObjC | 4.0     | CM         |           |
+| CoreMotion              | ObjC | 4.0     | CM         | Done      |
 | CoreTelephony           | ObjC | 4.0     | CT         |           | 
 | CoreText                | C    | 3.2     | CT         |           |
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |
