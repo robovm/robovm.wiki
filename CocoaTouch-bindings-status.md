@@ -20,7 +20,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CoreImage               | ObjC | 5.0     | CI         | Needs cleanup |
 | CoreLocation            | ObjC | 2.0     | CL         | Done      |
 | CoreMedia               | C    | 4.0     | CM         | Needs cleanup |
-| CoreMIDI                | ObjC | 4.2     | MIDI       |           |
+| CoreMIDI                | ObjC | 4.2     | MIDI       | Needs cleanup |
 | CoreMotion              | ObjC | 4.0     | CM         | Done      |
 | CoreTelephony           | ObjC | 4.0     | CT         |           | 
 | CoreText                | C    | 3.2     | CT         |           |
