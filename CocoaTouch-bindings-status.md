@@ -11,7 +11,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |
 | AudioUnit               | C    | 2.0     | AU,Audio   |           |
 | AVFoundation            | ObjC | 2.2     | AV         | Done      |
-| CFNetwork               | C    | 2.0     | CF         |           |
+| CFNetwork               | C    | 2.0     | CF         | Needs cleanup |
 | CoreAudio               | C    | 2.0     | Audio      | Done      |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Done      |
 | CoreData                | ObjC | 3.0     | NS         | Needs cleanup |
