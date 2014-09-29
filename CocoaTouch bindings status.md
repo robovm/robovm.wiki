@@ -11,8 +11,11 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |
 | AudioUnit               | C    | 2.0     | AU,Audio   |           |
 | AVFoundation            | ObjC | 2.2     | AV         | Done      |
+| AVKit                   |      | 8.0     | AV         |           |
 | CFNetwork               | C    | 2.0     | CF         | Needs cleanup |
+| CloudKit                |      | 8.0     | CK         |           |
 | CoreAudio               | C    | 2.0     | Audio      | Done      |
+| CoreAudioKit            |      | 8.0     | CA         |           |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Done      |
 | CoreData                | ObjC | 3.0     | NS         | Needs cleanup |
 | CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |
@@ -33,23 +36,33 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | GameKit                 | ObjC | 3.0     | GK         | Done      |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |
 | GSS                     | C    | 5.0     | gss        |           |
+| HealthKit               |      | 8.0     | HK         |           |
+| HomeKit                 |      | 8.0     | HM         |           |
 | iAd                     | ObjC | 4.0     | AD         | Done      |
 | ImageIO                 | C    | 4.0     | CG         |           |
 | JavaScriptCore          | C    | 7.0     | JS         |           |
+| LocalAuthentication     |      | 8.0     | LA         |           |
 | MapKit                  | ObjC | 3.0     | MK         | Done      |
 | MediaAccessibility      | C    | 7.0     | MA         |           |
 | MediaPlayer             | ObjC | 2.0     | MP         | Done      |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |
 | MessageUI               | ObjC | 3.0     | MF         | Done      |
+| Metal                   |      | 8.0     | MTL        |           |
 | MobileCoreServices      | C    | 3.0     | UT         |           |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done      |
+| NetworkExtension        |      | 8.0     | NE         |           |
 | NewsstandKit            | ObjC | 5.0     | NK         | Done      |
+| NotificationCenter      |      | 8.0     | NK         |           |
 | OpenAL                  | C    | 2.0     | AL         |           |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Done      |
 | PassKit                 | ObjC | 6.0     | PK         | Done      |
+| Photos                  |      | 8.0     | PH         |           |
+| PhotosUI                |      | 8.0     | PH         |           |
+| PushKit                 |      | 8.0     | PK         |           |
 | QuartzCore              | ObjC | 2.0     | CA         | Done      |
 | QuickLook               | ObjC | 4.0     | QL         | Done      |
 | SafariServices          | ObjC | 7.0     | SS         | Done      |
+| SceneKit                |      | 8.0     | SCN        |           |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
 | Social                  | ObjC | 6.0     | SL         | Done      |
 | SpriteKit               | ObjC | 7.0     | SK         | Done      |
@@ -57,3 +70,4 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | SystemConfiguration     | C    | 2.0     | SC         | Done      |
 | Twitter                 | ObjC | 5.0     | TW         | Done      |
 | UIKit                   | ObjC | 2.0     | UI         | Done      |
+| WebKit                  |      | 8.0     | WK         |           |
