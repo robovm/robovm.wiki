@@ -6,7 +6,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | Accounts                | ObjC | 5.0     | AC         | Needs cleanup |
 | AddressBook             | C    | 2.0     | AB         | Needs cleanup |
 | AddressBookUI           | ObjC | 2.0     | AB         | Needs cleanup |
-| AdSupport               | ObjC | 6.0     | AS         | Needs cleanup |
+| AdSupport               | ObjC | 6.0     | AS         | Done      |
 | AssetsLibrary           | ObjC | 4.0     | AL         | Needs cleanup |
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |
 | AudioUnit               | C    | 2.0     | AU,Audio   |           |
