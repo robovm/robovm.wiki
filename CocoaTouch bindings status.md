@@ -24,7 +24,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CoreLocation            | ObjC | 2.0     | CL         | Needs cleanup |
 | CoreMedia               | C    | 4.0     | CM         | Needs cleanup |
 | CoreMIDI                | ObjC | 4.2     | MIDI       | Needs cleanup |
-| CoreMotion              | ObjC | 4.0     | CM         | Done          |
+| CoreMotion              | ObjC | 4.0     | CM         | Done      |
 | CoreTelephony           | ObjC | 4.0     | CT         | Needs cleanup |
 | CoreText                | C    | 3.2     | CT         | Needs cleanup |
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |
@@ -66,7 +66,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
 | Social                  | ObjC | 6.0     | SL         | Needs cleanup |
 | SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |
-| StoreKit                | ObjC | 3.0     | SK         | Needs cleanup |
+| StoreKit                | ObjC | 3.0     | SK         | Done      |
 | SystemConfiguration     | C    | 2.0     | SC         | Needs cleanup |
 | Twitter                 | ObjC | 5.0     | TW         | Needs cleanup |
 | UIKit                   | ObjC | 2.0     | UI         | Needs cleanup |
