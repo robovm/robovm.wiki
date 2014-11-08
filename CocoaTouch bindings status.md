@@ -36,7 +36,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | GameKit                 | ObjC | 3.0     | GK         | Needs cleanup |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |
 | GSS                     | C    | 5.0     | gss        |           |
-| HealthKit               | ObjC | 8.0     | HK         | Only NSError exception missing |
+| HealthKit               | ObjC | 8.0     | HK         | Done      |
 | HomeKit                 | ObjC | 8.0     | HM         |           |
 | iAd                     | ObjC | 4.0     | AD         | Needs cleanup |
 | ImageIO                 | C    | 4.0     | CG         |           |
