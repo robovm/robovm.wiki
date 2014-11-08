@@ -3,7 +3,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | Framework               | Lang | Version | Prefix     | Status    |
 | ----------------------- | ---- | ------- | ---------- | --------- |
 | Accelerate              | C    | 4.0     | cblas,vDSP |           |
-| Accounts                | ObjC | 5.0     | AC         | Needs cleanup |
+| Accounts                | ObjC | 5.0     | AC         | Done      |
 | AddressBook             | C    | 2.0     | AB         | Needs cleanup |
 | AddressBookUI           | ObjC | 2.0     | AB         | Needs cleanup |
 | AdSupport               | ObjC | 6.0     | AS         | Done      |
