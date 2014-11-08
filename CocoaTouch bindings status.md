@@ -68,6 +68,6 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |
 | StoreKit                | ObjC | 3.0     | SK         | Done      |
 | SystemConfiguration     | C    | 2.0     | SC         | Needs cleanup |
-| Twitter                 | ObjC | 5.0     | TW         | Needs cleanup |
+| Twitter                 | ObjC | 5.0     | TW         | Done      |
 | UIKit                   | ObjC | 2.0     | UI         | Needs cleanup |
 | WebKit                  |      | 8.0     | WK         |           |
