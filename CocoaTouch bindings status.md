@@ -41,7 +41,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | iAd                     | ObjC | 4.0     | AD         | Needs cleanup |
 | ImageIO                 | C    | 4.0     | CG         |           |
 | JavaScriptCore          | C    | 7.0     | JS         |           |
-| LocalAuthentication     |      | 8.0     | LA         |           |
+| LocalAuthentication     | ObjC | 8.0     | LA         | Done      |
 | MapKit                  | ObjC | 3.0     | MK         | Needs cleanup |
 | MediaAccessibility      | C    | 7.0     | MA         |           |
 | MediaPlayer             | ObjC | 2.0     | MP         | Needs cleanup |
