@@ -13,7 +13,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup |
 | AVKit                   |      | 8.0     | AV         |           |
 | CFNetwork               | C    | 2.0     | CF         | Needs cleanup |
-| CloudKit                |      | 8.0     | CK         |           |
+| CloudKit                | ObjC | 8.0     | CK         |           |
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |
 | CoreAudioKit            |      | 8.0     | CA         |           |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Needs cleanup |
@@ -52,17 +52,17 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Needs cleanup |
 | NetworkExtension        |      | 8.0     | NE         |           |
 | NewsstandKit            | ObjC | 5.0     | NK         | Needs cleanup |
-| NotificationCenter      |      | 8.0     | NK         | Done      |
+| NotificationCenter      | ObjC | 8.0     | NK         | Done      |
 | OpenAL                  | C    | 2.0     | AL         |           |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |
 | PassKit                 | ObjC | 6.0     | PK         | Needs cleanup |
 | Photos                  |      | 8.0     | PH         |           |
 | PhotosUI                |      | 8.0     | PH         |           |
-| PushKit                 |      | 8.0     | PK         | Done      |
+| PushKit                 | ObjC | 8.0     | PK         | Done      |
 | QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |
 | QuickLook               | ObjC | 4.0     | QL         | Needs cleanup |
 | SafariServices          | ObjC | 7.0     | SS         | Needs cleanup |
-| SceneKit                |      | 8.0     | SCN        |           |
+| SceneKit                | ObjC | 8.0     | SCN        |           |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
 | Social                  | ObjC | 6.0     | SL         | Needs cleanup |
 | SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |
