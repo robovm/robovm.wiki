@@ -31,7 +31,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | EventKit                | ObjC | 4.0     | EK         | Needs cleanup |
 | EventKitUI              | ObjC | 4.0     | EK         | Needs cleanup |
 | ExternalAccessory       | ObjC | 3.0     | EA         | Needs cleanup |
-| Foundation              | ObjC | 2.0     | NS         | Needs cleanup |
+| Foundation              | ObjC | 2.0     | NS         | Done      |
 | GameController          | ObjC | 7.0     | GC         | Done      |
 | GameKit                 | ObjC | 3.0     | GK         | Needs cleanup |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |
@@ -52,13 +52,13 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Needs cleanup |
 | NetworkExtension        |      | 8.0     | NE         |           |
 | NewsstandKit            | ObjC | 5.0     | NK         | Needs cleanup |
-| NotificationCenter      |      | 8.0     | NK         |           |
+| NotificationCenter      |      | 8.0     | NK         | Done      |
 | OpenAL                  | C    | 2.0     | AL         |           |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |
 | PassKit                 | ObjC | 6.0     | PK         | Needs cleanup |
 | Photos                  |      | 8.0     | PH         |           |
 | PhotosUI                |      | 8.0     | PH         |           |
-| PushKit                 |      | 8.0     | PK         |           |
+| PushKit                 |      | 8.0     | PK         | Done      |
 | QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |
 | QuickLook               | ObjC | 4.0     | QL         | Needs cleanup |
 | SafariServices          | ObjC | 7.0     | SS         | Needs cleanup |
@@ -69,5 +69,5 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | StoreKit                | ObjC | 3.0     | SK         | Done      |
 | SystemConfiguration     | C    | 2.0     | SC         | Needs cleanup |
 | Twitter                 | ObjC | 5.0     | TW         | Done      |
-| UIKit                   | ObjC | 2.0     | UI         | Needs cleanup |
+| UIKit                   | ObjC | 2.0     | UI         | Done      |
 | WebKit                  |      | 8.0     | WK         |           |
