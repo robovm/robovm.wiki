@@ -17,11 +17,11 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |
 | CoreAudioKit            |      | 8.0     | CA         |           |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Needs cleanup |
-| CoreData                | ObjC | 3.0     | NS         | Needs cleanup |
+| CoreData                | ObjC | 3.0     | NS         | Done      |
 | CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |
 | CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |
 | CoreImage               | ObjC | 5.0     | CI         | Needs cleanup |
-| CoreLocation            | ObjC | 2.0     | CL         | Needs cleanup |
+| CoreLocation            | ObjC | 2.0     | CL         | Done      |
 | CoreMedia               | C    | 4.0     | CM         | Needs cleanup |
 | CoreMIDI                | ObjC | 4.2     | MIDI       | Needs cleanup |
 | CoreMotion              | ObjC | 4.0     | CM         | Done      |
