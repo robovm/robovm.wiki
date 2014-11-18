@@ -64,8 +64,8 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | SafariServices          | ObjC | 7.0     | SS         | Needs cleanup |
 | SceneKit                | ObjC | 8.0     | SCN        |           |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
-| Social                  | ObjC | 6.0     | SL         | Needs cleanup |
-| SpriteKit               | ObjC | 7.0     | SK         | Done      |
+| Social                  | ObjC | 6.0     | SL         | Done      |
+| SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |
 | StoreKit                | ObjC | 3.0     | SK         | Done      |
 | SystemConfiguration     | C    | 2.0     | SC         | Needs cleanup |
 | Twitter                 | ObjC | 5.0     | TW         | Done      |
