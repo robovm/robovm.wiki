@@ -16,7 +16,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | CloudKit                | ObjC | 8.0     | CK         |           |
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |
 | CoreAudioKit            |      | 8.0     | CA         |           |
-| CoreBluetooth           | ObjC | 5.0     | CB         | Needs cleanup |
+| CoreBluetooth           | ObjC | 5.0     | CB         | Done      |
 | CoreData                | ObjC | 3.0     | NS         | Done      |
 | CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |
 | CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |
@@ -65,7 +65,7 @@ This page is used to track the status of the bindings for the CocoaTouch framewo
 | SceneKit                | ObjC | 8.0     | SCN        |           |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |
 | Social                  | ObjC | 6.0     | SL         | Needs cleanup |
-| SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |
+| SpriteKit               | ObjC | 7.0     | SK         | Done      |
 | StoreKit                | ObjC | 3.0     | SK         | Done      |
 | SystemConfiguration     | C    | 2.0     | SC         | Needs cleanup |
 | Twitter                 | ObjC | 5.0     | TW         | Done      |
