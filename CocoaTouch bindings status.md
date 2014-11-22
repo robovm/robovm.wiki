@@ -28,7 +28,7 @@ has a list of all frameworks available in iOS.
 | CoreMedia               | C    | 4.0     | CM         | Needs cleanup |        |
 | CoreMIDI                | ObjC | 4.2     | MIDI       | Needs cleanup |        |
 | CoreMotion              | ObjC | 4.0     | CM         | Done          |        |
-| CoreTelephony           | ObjC | 4.0     | CT         | Needs cleanup |        |
+| CoreTelephony           | ObjC | 4.0     | CT         | Done          |        |
 | CoreText                | C    | 3.2     | CT         | Needs cleanup |        |
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |        |
 | EventKit                | ObjC | 4.0     | EK         | Needs cleanup |        |
@@ -70,7 +70,7 @@ has a list of all frameworks available in iOS.
 | Social                  | ObjC | 6.0     | SL         | Done          |        |
 | SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |        |
 | StoreKit                | ObjC | 3.0     | SK         | Done          |        |
-| SystemConfiguration     | C    | 2.0     | SC         | Needs cleanup |        |
+| SystemConfiguration     | C    | 2.0     | SC         | Done          |        |
 | Twitter                 | ObjC | 5.0     | TW         | Done          |        |
 | UIKit                   | ObjC | 2.0     | UI         | Done          |        |
 | WebKit                  |      | 8.0     | WK         |               |        |
