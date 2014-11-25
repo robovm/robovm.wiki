@@ -58,7 +58,7 @@ By default this script will build both debug and release builds for all architec
 $ vm/build.sh --help
 ```
 
-The build script installs the static library files produced by the build to `vm/target/binaries/`. If you've made a change to the vm code that you want to check in to the Git repository or want to use in a RoboVM distribution the libraries you've built have to be copied to `vm/binaries/`. Run
+The build script installs the static library files produced by the build to `vm/target/binaries/`. If you've made a change to the vm code that you want to use in a RoboVM distribution the libraries you've built have to be copied to `vm/binaries/`. Run
 ```bash
 $ vm/copy-binaries.sh
 ```
@@ -85,6 +85,9 @@ org.robovm.libimobiledevice.LibIMobileDeviceException: LOCKDOWN_E_PASSWORD_PROTE
 ```
 make sure you do not have an iOS device connected that has **not** been provisioned for development.
 
+## Building a distribution
+
+First build and install the artifacts from the core Git repository into your local Maven repository. Then clone the `robovm-dist` repository (must be in the same folder as the `robovm` folder from the core repo) and run `mvn clean install`. You will then have a distribution `tar.gz` in `package/target/`.
 
 ## Source code layout
 
