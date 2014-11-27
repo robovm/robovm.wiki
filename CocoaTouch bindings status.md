@@ -14,7 +14,7 @@ has a list of all frameworks available in iOS.
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |        |
 | AudioUnit               | C    | 2.0     | AU,Audio   |               |        |
 | AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup | X      |
-| AVKit                   |      | 8.0     | AV         | Done          | X      |
+| AVKit                   | ObjC | 8.0     | AV         | Done          | X      |
 | CFNetwork               | C    | 2.0     | CF         | Needs cleanup |        |
 | CloudKit                | ObjC | 8.0     | CK         |               |        |
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |        |
@@ -50,7 +50,7 @@ has a list of all frameworks available in iOS.
 | MediaPlayer             | ObjC | 2.0     | MP         | Needs cleanup |        |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
 | MessageUI               | ObjC | 3.0     | MF         | Needs cleanup |        |
-| Metal                   |      | 8.0     | MTL        | In progress   |        |
+| Metal                   | ObjC | 8.0     | MTL        | In progress   |        |
 | MobileCoreServices      | C    | 3.0     | UT         |               |        |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Needs cleanup |        |
 | NetworkExtension        |      | 8.0     | NE         |               |        |
@@ -61,7 +61,7 @@ has a list of all frameworks available in iOS.
 | PassKit                 | ObjC | 6.0     | PK         | Needs cleanup |        |
 | Photos                  |      | 8.0     | PH         |               |        |
 | PhotosUI                |      | 8.0     | PH         |               |        |
-| PushKit                 | ObjC | 8.0     | PK         | Done          |        |
+| PushKit                 | ObjC | 8.0     | PK         | Done          | X      |
 | QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |        |
 | QuickLook               | ObjC | 4.0     | QL         | Needs cleanup |        |
 | SafariServices          | ObjC | 7.0     | SS         | Needs cleanup |        |
