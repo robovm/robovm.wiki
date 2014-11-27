@@ -6,56 +6,56 @@ has a list of all frameworks available in iOS.
 | Framework               | Lang | Version | Prefix     | Status        | iOS 8? |
 | ----------------------- | ---- | ------- | ---------- | ------------- | ------ |
 | Accelerate              | C    | 4.0     | cblas,vDSP |               |        |
-| Accounts                | ObjC | 5.0     | AC         | Done          |        |
+| Accounts                | ObjC | 5.0     | AC         | Done          | X      |
 | AddressBook             | C    | 2.0     | AB         | Needs cleanup |        |
 | AddressBookUI           | ObjC | 2.0     | AB         | Needs cleanup |        |
-| AdSupport               | ObjC | 6.0     | AS         | Done          |        |
+| AdSupport               | ObjC | 6.0     | AS         | Done          | X      |
 | AssetsLibrary           | ObjC | 4.0     | AL         | Needs cleanup |        |
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |        |
 | AudioUnit               | C    | 2.0     | AU,Audio   |               |        |
-| AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup |        |
-| AVKit                   |      | 8.0     | AV         |               |        |
+| AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup | X      |
+| AVKit                   |      | 8.0     | AV         | Done          | X      |
 | CFNetwork               | C    | 2.0     | CF         | Needs cleanup |        |
 | CloudKit                | ObjC | 8.0     | CK         |               |        |
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |        |
 | CoreAudioKit            |      | 8.0     | CA         |               |        |
-| CoreBluetooth           | ObjC | 5.0     | CB         | Done          |        |
-| CoreData                | ObjC | 3.0     | NS         | Done          |        |
+| CoreBluetooth           | ObjC | 5.0     | CB         | Done          | X      |
+| CoreData                | ObjC | 3.0     | NS         | Done          | X      |
 | CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |        |
 | CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |        |
-| CoreImage               | ObjC | 5.0     | CI         | Needs cleanup |        |
-| CoreLocation            | ObjC | 2.0     | CL         | Done          |        |
+| CoreImage               | ObjC | 5.0     | CI         | Done          | X      |
+| CoreLocation            | ObjC | 2.0     | CL         | Done          | X      |
 | CoreMedia               | C    | 4.0     | CM         | Needs cleanup |        |
 | CoreMIDI                | ObjC | 4.2     | MIDI       | Needs cleanup |        |
-| CoreMotion              | ObjC | 4.0     | CM         | Done          |        |
-| CoreTelephony           | ObjC | 4.0     | CT         | Done          |        |
+| CoreMotion              | ObjC | 4.0     | CM         | Done          | X      |
+| CoreTelephony           | ObjC | 4.0     | CT         | Done          | X      |
 | CoreText                | C    | 3.2     | CT         | Needs cleanup |        |
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |        |
 | EventKit                | ObjC | 4.0     | EK         | Needs cleanup |        |
 | EventKitUI              | ObjC | 4.0     | EK         | Needs cleanup |        |
 | ExternalAccessory       | ObjC | 3.0     | EA         | Needs cleanup |        |
-| Foundation              | ObjC | 2.0     | NS         | Done          |        |
-| GameController          | ObjC | 7.0     | GC         | Done          |        |
+| Foundation              | ObjC | 2.0     | NS         | Done          | X      |
+| GameController          | ObjC | 7.0     | GC         | Done          | X      |
 | GameKit                 | ObjC | 3.0     | GK         | Needs cleanup |        |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |        |
 | GSS                     | C    | 5.0     | gss        |               |        |
-| HealthKit               | ObjC | 8.0     | HK         | Done          |        |
+| HealthKit               | ObjC | 8.0     | HK         | Done          | X      |
 | HomeKit                 | ObjC | 8.0     | HM         |               |        |
-| iAd                     | ObjC | 4.0     | AD         | Needs cleanup |        |
-| ImageIO                 | C    | 4.0     | CG         |               |        |
+| iAd                     | ObjC | 4.0     | AD         | Done          | X      |
+| ImageIO                 | C    | 4.0     | CG         | Done          | X      |
 | JavaScriptCore          | C    | 7.0     | JS         |               |        |
-| LocalAuthentication     | ObjC | 8.0     | LA         | Done          |        |
+| LocalAuthentication     | ObjC | 8.0     | LA         | Done          | X      |
 | MapKit                  | ObjC | 3.0     | MK         | Needs cleanup |        |
 | MediaAccessibility      | C    | 7.0     | MA         |               |        |
 | MediaPlayer             | ObjC | 2.0     | MP         | Needs cleanup |        |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
 | MessageUI               | ObjC | 3.0     | MF         | Needs cleanup |        |
-| Metal                   |      | 8.0     | MTL        |               |        |
+| Metal                   |      | 8.0     | MTL        | In progress   |        |
 | MobileCoreServices      | C    | 3.0     | UT         |               |        |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Needs cleanup |        |
 | NetworkExtension        |      | 8.0     | NE         |               |        |
 | NewsstandKit            | ObjC | 5.0     | NK         | Needs cleanup |        |
-| NotificationCenter      | ObjC | 8.0     | NK         | Done          |        |
+| NotificationCenter      | ObjC | 8.0     | NK         | Done          | X      |
 | OpenAL                  | C    | 2.0     | AL         |               |        |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |        |
 | PassKit                 | ObjC | 6.0     | PK         | Needs cleanup |        |
