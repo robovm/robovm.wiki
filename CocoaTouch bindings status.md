@@ -67,10 +67,10 @@ has a list of all frameworks available in iOS.
 | SafariServices          | ObjC | 7.0     | SS         | Needs cleanup |        |
 | SceneKit                | ObjC | 8.0     | SCN        |               |        |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |        |
-| Social                  | ObjC | 6.0     | SL         | Done          |        |
+| Social                  | ObjC | 6.0     | SL         | Done          | X      |
 | SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |        |
-| StoreKit                | ObjC | 3.0     | SK         | Done          |        |
-| SystemConfiguration     | C    | 2.0     | SC         | Done          |        |
-| Twitter                 | ObjC | 5.0     | TW         | Done          |        |
-| UIKit                   | ObjC | 2.0     | UI         | Done          |        |
+| StoreKit                | ObjC | 3.0     | SK         | Done          | X      |
+| SystemConfiguration     | C    | 2.0     | SC         | Done          | X      |
+| Twitter                 | ObjC | 5.0     | TW         | Done          | X      |
+| UIKit                   | ObjC | 2.0     | UI         | Done          | X      |
 | WebKit                  |      | 8.0     | WK         |               |        |
