@@ -49,7 +49,7 @@ has a list of all frameworks available in iOS.
 | MediaAccessibility      | C    | 7.0     | MA         |               |        |
 | MediaPlayer             | ObjC | 2.0     | MP         | Needs cleanup |        |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
-| MessageUI               | ObjC | 3.0     | MF         | Needs cleanup |        |
+| MessageUI               | ObjC | 3.0     | MF         | Done          | X      |
 | Metal                   | ObjC | 8.0     | MTL        | In progress   |        |
 | MobileCoreServices      | C    | 3.0     | UT         |               |        |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Needs cleanup |        |
@@ -58,13 +58,13 @@ has a list of all frameworks available in iOS.
 | NotificationCenter      | ObjC | 8.0     | NK         | Done          | X      |
 | OpenAL                  | C    | 2.0     | AL         |               |        |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |        |
-| PassKit                 | ObjC | 6.0     | PK         | Needs cleanup |        |
+| PassKit                 | ObjC | 6.0     | PK         | Done          | X      |
 | Photos                  |      | 8.0     | PH         |               |        |
 | PhotosUI                |      | 8.0     | PH         |               |        |
 | PushKit                 | ObjC | 8.0     | PK         | Done          | X      |
 | QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |        |
 | QuickLook               | ObjC | 4.0     | QL         | Done          | X      |
-| SafariServices          | ObjC | 7.0     | SS         | Needs cleanup |        |
+| SafariServices          | ObjC | 7.0     | SS         | Done          | X      |
 | SceneKit                | ObjC | 8.0     | SCN        |               |        |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |        |
 | Social                  | ObjC | 6.0     | SL         | Done          | X      |
