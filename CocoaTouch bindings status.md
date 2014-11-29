@@ -40,21 +40,21 @@ has a list of all frameworks available in iOS.
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |        |
 | GSS                     | C    | 5.0     | gss        |               |        |
 | HealthKit               | ObjC | 8.0     | HK         | Done          | X      |
-| HomeKit                 | ObjC | 8.0     | HM         |               |        |
+| HomeKit                 | ObjC | 8.0     | HM         | Done          | X      |
 | iAd                     | ObjC | 4.0     | AD         | Done          | X      |
 | ImageIO                 | C    | 4.0     | CG         | Done          | X      |
 | JavaScriptCore          | C    | 7.0     | JS         |               |        |
 | LocalAuthentication     | ObjC | 8.0     | LA         | Done          | X      |
 | MapKit                  | ObjC | 3.0     | MK         | Needs cleanup |        |
 | MediaAccessibility      | C    | 7.0     | MA         |               |        |
-| MediaPlayer             | ObjC | 2.0     | MP         | Needs cleanup |        |
+| MediaPlayer             | ObjC | 2.0     | MP         | Done          | X      |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
 | MessageUI               | ObjC | 3.0     | MF         | Done          | X      |
 | Metal                   | ObjC | 8.0     | MTL        | In progress   |        |
 | MobileCoreServices      | C    | 3.0     | UT         |               |        |
-| MultipeerConnectivity   | ObjC | 7.0     | MC         | Needs cleanup |        |
+| MultipeerConnectivity   | ObjC | 7.0     | MC         | Done          | X      |
 | NetworkExtension        |      | 8.0     | NE         |               |        |
-| NewsstandKit            | ObjC | 5.0     | NK         | Needs cleanup |        |
+| NewsstandKit            | ObjC | 5.0     | NK         | Done          | X      |
 | NotificationCenter      | ObjC | 8.0     | NK         | Done          | X      |
 | OpenAL                  | C    | 2.0     | AL         |               |        |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |        |
