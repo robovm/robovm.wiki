@@ -10,7 +10,7 @@ has a list of all frameworks available in iOS.
 | AddressBook             | C    | 2.0     | AB         | Needs cleanup |        |
 | AddressBookUI           | ObjC | 2.0     | AB         | Needs cleanup |        |
 | AdSupport               | ObjC | 6.0     | AS         | Done          | X      |
-| AssetsLibrary           | ObjC | 4.0     | AL         | Needs cleanup |        |
+| AssetsLibrary           | ObjC | 4.0     | AL         | Done          | X      |
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |        |
 | AudioUnit               | C    | 2.0     | AU,Audio   |               |        |
 | AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup | X      |
@@ -33,7 +33,7 @@ has a list of all frameworks available in iOS.
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |        |
 | EventKit                | ObjC | 4.0     | EK         | Needs cleanup |        |
 | EventKitUI              | ObjC | 4.0     | EK         | Needs cleanup |        |
-| ExternalAccessory       | ObjC | 3.0     | EA         | Needs cleanup |        |
+| ExternalAccessory       | ObjC | 3.0     | EA         | Done          | X      |
 | Foundation              | ObjC | 2.0     | NS         | Done          | X      |
 | GameController          | ObjC | 7.0     | GC         | Done          | X      |
 | GameKit                 | ObjC | 3.0     | GK         | Needs cleanup |        |
