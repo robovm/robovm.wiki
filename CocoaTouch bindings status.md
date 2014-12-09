@@ -50,7 +50,7 @@ has a list of all frameworks available in iOS.
 | MediaPlayer             | ObjC | 2.0     | MP         | Done          | X      |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
 | MessageUI               | ObjC | 3.0     | MF         | Done          | X      |
-| Metal                   | ObjC | 8.0     | MTL        | In progress   |        |
+| Metal                   | ObjC | 8.0     | MTL        | Done          | X      |
 | MobileCoreServices      | C    | 3.0     | UT         |               |        |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done          | X      |
 | NetworkExtension        |      | 8.0     | NE         |               |        |
