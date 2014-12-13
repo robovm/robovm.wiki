@@ -65,7 +65,7 @@ has a list of all frameworks available in iOS.
 | QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |        |
 | QuickLook               | ObjC | 4.0     | QL         | Done          | X      |
 | SafariServices          | ObjC | 7.0     | SS         | Done          | X      |
-| SceneKit                | ObjC | 8.0     | SCN        |               |        |
+| SceneKit                | ObjC | 8.0     | SCN        | Done          | X      |
 | Security                | C    | 2.0     | CSSM,Sec   | Needs cleanup |        |
 | Social                  | ObjC | 6.0     | SL         | Done          | X      |
 | SpriteKit               | ObjC | 7.0     | SK         | Needs cleanup |        |
