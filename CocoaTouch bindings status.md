@@ -3,7 +3,7 @@ framework bindings. [Apple's documentation
 site](https://developer.apple.com/library/ios/documentation/miscellaneous/conceptual/iphoneostechoverview/iPhoneOSFrameworks/iPhoneOSFrameworks.html)
 has a list of all frameworks available in iOS.
 
-| Framework               | Lang | Version | Prefix     | Status        | iOS 8? |
+| Framework               | Lang | Version | Prefix     | Status        | iOS 8 |
 | ----------------------- | ---- | ------- | ---------- | ------------- | ------ |
 | Accelerate              | C    | 4.0     | cblas,vDSP |               |        |
 | Accounts                | ObjC | 5.0     | AC         | Done          | X      |
