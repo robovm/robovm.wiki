@@ -7,8 +7,8 @@ has a list of all frameworks available in iOS.
 | ----------------------- | ---- | ------- | ---------- | ------------- | ------ |
 | Accelerate              | C    | 4.0     | cblas,vDSP |               |        |
 | Accounts                | ObjC | 5.0     | AC         | Done          | X      |
-| AddressBook             | C    | 2.0     | AB         | Needs cleanup |        |
-| AddressBookUI           | ObjC | 2.0     | AB         | Needs cleanup |        |
+| AddressBook             | C    | 2.0     | AB         | Done          | X      |
+| AddressBookUI           | ObjC | 2.0     | AB         | Done          | X      |
 | AdSupport               | ObjC | 6.0     | AS         | Done          | X      |
 | AssetsLibrary           | ObjC | 4.0     | AL         | Done          | X      |
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |        |
