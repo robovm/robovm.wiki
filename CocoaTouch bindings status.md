@@ -62,7 +62,7 @@ has a list of all frameworks available in iOS.
 | Photos                  |      | 8.0     | PH         |               |        |
 | PhotosUI                |      | 8.0     | PH         |               |        |
 | PushKit                 | ObjC | 8.0     | PK         | Done          | X      |
-| QuartzCore              | ObjC | 2.0     | CA         | Needs cleanup |        |
+| QuartzCore              | ObjC | 2.0     | CA         | Done          | X      |
 | QuickLook               | ObjC | 4.0     | QL         | Done          | X      |
 | SafariServices          | ObjC | 7.0     | SS         | Done          | X      |
 | SceneKit                | ObjC | 8.0     | SCN        | Done          | X      |
