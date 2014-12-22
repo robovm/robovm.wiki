@@ -36,7 +36,7 @@ has a list of all frameworks available in iOS.
 | ExternalAccessory       | ObjC | 3.0     | EA         | Done          | X      |
 | Foundation              | ObjC | 2.0     | NS         | Done          | X      |
 | GameController          | ObjC | 7.0     | GC         | Done          | X      |
-| GameKit                 | ObjC | 3.0     | GK         | Needs cleanup |        |
+| GameKit                 | ObjC | 3.0     | GK         | Done          | X      |
 | GLKit                   | ObjC | 5.0     | GLK        | Needs cleanup |        |
 | GSS                     | C    | 5.0     | gss        |               |        |
 | HealthKit               | ObjC | 8.0     | HK         | Done          | X      |
