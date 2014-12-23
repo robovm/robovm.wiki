@@ -77,4 +77,4 @@ symbolicatecrash -v "MyApp 2014-02-13 07-15.crash" > "MyApp 2014-02-13 07-15-sym
 
 For more information, see these resources:
 * [this StackOverflow post, which can be credited for a lot of this information](http://stackoverflow.com/questions/1460892/symbolicating-iphone-app-crash-reports)
-* [agentsim's Symbolicator project on GitHub, aiming for drang-and-drop symbolication support](https://github.com/agentsim/Symbolicator)
+* [agentsim's Symbolicator project on GitHub, aiming for drag-and-drop symbolication support](https://github.com/agentsim/Symbolicator)
