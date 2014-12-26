@@ -45,7 +45,7 @@ has a list of all frameworks available in iOS.
 | ImageIO                 | C    | 4.0     | CG         | Done          | X      |
 | JavaScriptCore          | C    | 7.0     | JS         |               |        |
 | LocalAuthentication     | ObjC | 8.0     | LA         | Done          | X      |
-| MapKit                  | ObjC | 3.0     | MK         | Needs cleanup |        |
+| MapKit                  | ObjC | 3.0     | MK         | Done          | X      |
 | MediaAccessibility      | C    | 7.0     | MA         |               |        |
 | MediaPlayer             | ObjC | 2.0     | MP         | Done          | X      |
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
@@ -59,8 +59,8 @@ has a list of all frameworks available in iOS.
 | OpenAL                  | C    | 2.0     | AL         |               |        |
 | OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |        |
 | PassKit                 | ObjC | 6.0     | PK         | Done          | X      |
-| Photos                  |      | 8.0     | PH         |               |        |
-| PhotosUI                |      | 8.0     | PH         |               |        |
+| Photos                  | ObjC | 8.0     | PH         | Done          | X      |
+| PhotosUI                | ObjC | 8.0     | PH         | Done          | X      |
 | PushKit                 | ObjC | 8.0     | PK         | Done          | X      |
 | QuartzCore              | ObjC | 2.0     | CA         | Done          | X      |
 | QuickLook               | ObjC | 4.0     | QL         | Done          | X      |
