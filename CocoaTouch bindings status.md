@@ -51,7 +51,7 @@ has a list of all frameworks available in iOS.
 | MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
 | MessageUI               | ObjC | 3.0     | MF         | Done          | X      |
 | Metal                   | ObjC | 8.0     | MTL        | Done          | X      |
-| MobileCoreServices      | C    | 3.0     | UT         |               |        |
+| MobileCoreServices      | C    | 3.0     | UT         | Done          | X      |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done          | X      |
 | NetworkExtension        |      | 8.0     | NE         |               |        |
 | NewsstandKit            | ObjC | 5.0     | NK         | Done          | X      |
@@ -73,4 +73,4 @@ has a list of all frameworks available in iOS.
 | SystemConfiguration     | C    | 2.0     | SC         | Done          | X      |
 | Twitter                 | ObjC | 5.0     | TW         | Done          | X      |
 | UIKit                   | ObjC | 2.0     | UI         | Done          | X      |
-| WebKit                  |      | 8.0     | WK         |               |        |
+| WebKit                  | ObjC | 8.0     | WK         | Done          | X      |
