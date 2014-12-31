@@ -53,7 +53,7 @@ has a list of all frameworks available in iOS.
 | Metal                   | ObjC | 8.0     | MTL        | Done          | X      |
 | MobileCoreServices      | C    | 3.0     | UT         | Done          | X      |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done          | X      |
-| NetworkExtension        |      | 8.0     | NE         |               |        |
+| NetworkExtension        | ObjC | 8.0     | NE         | Done          | X      |
 | NewsstandKit            | ObjC | 5.0     | NK         | Done          | X      |
 | NotificationCenter      | ObjC | 8.0     | NK         | Done          | X      |
 | OpenAL                  | C    | 2.0     | AL         |               |        |
