@@ -57,7 +57,7 @@ has a list of all frameworks available in iOS.
 | NewsstandKit            | ObjC | 5.0     | NK         | Done          | X      |
 | NotificationCenter      | ObjC | 8.0     | NK         | Done          | X      |
 | OpenAL                  | C    | 2.0     | AL         |               |        |
-| OpenGLES                | ObjC | 2.0     | EAGL,GL    | Needs cleanup |        |
+| OpenGLES                | ObjC | 2.0     | EAGL,GL    | Done          | X      |
 | PassKit                 | ObjC | 6.0     | PK         | Done          | X      |
 | Photos                  | ObjC | 8.0     | PH         | Done          | X      |
 | PhotosUI                | ObjC | 8.0     | PH         | Done          | X      |
