@@ -15,7 +15,7 @@ has a list of all frameworks available in iOS.
 | AudioUnit               | C    | 2.0     | AU,Audio   |               |        |
 | AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup | X      |
 | AVKit                   | ObjC | 8.0     | AV         | Done          | X      |
-| CFNetwork               | C    | 2.0     | CF         | Needs cleanup |        |
+| CFNetwork               | C    | 2.0     | CF         | Done          | X      |
 | CloudKit                | ObjC | 8.0     | CK         | Done          | X      |
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |        |
 | CoreAudioKit            |      | 8.0     | CA         |               |        |
