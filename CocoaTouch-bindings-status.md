@@ -21,7 +21,7 @@ has a list of all frameworks available in iOS.
 | CoreAudioKit            |      | 8.0     | CA         |               |        |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Done          | X      |
 | CoreData                | ObjC | 3.0     | NS         | Done          | X      |
-| CoreFoundation          | C    | 2.0     | CF         | Needs cleanup |        |
+| CoreFoundation          | C    | 2.0     | CF         | Done          | X      |
 | CoreGraphics            | C    | 2.0     | CG         | Needs cleanup |        |
 | CoreImage               | ObjC | 5.0     | CI         | Done          | X      |
 | CoreLocation            | ObjC | 2.0     | CL         | Done          | X      |
