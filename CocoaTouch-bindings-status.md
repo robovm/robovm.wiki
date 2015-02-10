@@ -13,7 +13,7 @@ has a list of all frameworks available in iOS.
 | AssetsLibrary           | ObjC | 4.0     | AL         | Done          | X      |
 | AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup |        |
 | AudioUnit               | C    | 2.0     | AU,Audio   |               |        |
-| AVFoundation            | ObjC | 2.2     | AV         | Needs cleanup | X      |
+| AVFoundation            | ObjC | 2.2     | AV         | Done          | X      |
 | AVKit                   | ObjC | 8.0     | AV         | Done          | X      |
 | CFNetwork               | C    | 2.0     | CF         | Done          | X      |
 | CloudKit                | ObjC | 8.0     | CK         | Done          | X      |
@@ -29,7 +29,7 @@ has a list of all frameworks available in iOS.
 | CoreMIDI                | ObjC | 4.2     | MIDI       | Needs cleanup |        |
 | CoreMotion              | ObjC | 4.0     | CM         | Done          | X      |
 | CoreTelephony           | ObjC | 4.0     | CT         | Done          | X      |
-| CoreText                | C    | 3.2     | CT         | Needs cleanup |        |
+| CoreText                | C    | 3.2     | CT         | Done          | X      |
 | CoreVideo               | C    | 4.0     | CV         | Needs cleanup |        |
 | EventKit                | ObjC | 4.0     | EK         | Done          | X      |
 | EventKitUI              | ObjC | 4.0     | EK         | Done          | X      |
