@@ -27,7 +27,7 @@ The `symbolicatecrash` needs the `DEVELOPER_DIR` environment variable to be set:
 export DEVELOPER_DIR=`xcode-select -print-path`
 ```
 
-Now connect your device, open Xcode and select Window -> Organizer. Locate your crash report on your connected device and export it. (On newer versions of Xcode, this can be done under Window -> Devices -> (Your device) -> "View device logs", select the log and use the "Export" option from the context menu)
+Now connect your device, open Xcode and select Window -> Devices -> (Your device) -> "View device logs", select the log and use the Export option from the context menu (right-click the log entry in the list of logs on the left).
 
 A `.crash` file will be created. To run `symbolicatecrash` we also need the path to the `.app` and `.dsym` folders of our application. If you use the Eclipse plugin these will be located in the `.metadata/.plugins/org.robovm.eclipse.ui/build` folder in your Eclipse workspace. If you use the Maven plugin you should have the folders in the `target/` folder. If the crash report comes from iTunesConnect you should have the `.app` folder in the folder where you created the `.IPA` file.
 
