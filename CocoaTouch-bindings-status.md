@@ -48,7 +48,7 @@ has a list of all frameworks available in iOS.
 | MapKit                  | ObjC | 3.0     | MK         | Done          | X      |
 | MediaAccessibility      | C    | 7.0     | MA         |               |        |
 | MediaPlayer             | ObjC | 2.0     | MP         | Done          | X      |
-| MediaToolbox            | C    | 6.0     | MT         | Needs cleanup |        |
+| MediaToolbox            | C    | 6.0     | MT         | Done          | X      |
 | MessageUI               | ObjC | 3.0     | MF         | Done          | X      |
 | Metal                   | ObjC | 8.0     | MTL        | Done          | X      |
 | MobileCoreServices      | C    | 3.0     | UT         | Done          | X      |
