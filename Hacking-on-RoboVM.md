@@ -150,6 +150,24 @@ Only the last line is usually necessary to rerun the tests. A single executable 
 $ rm -rf /tmp/robovm-vts.*
 ```
 
+### libcore tests
+The tests in `tests/libcore` check if the runtime libraries are behaving correctly. Some of the tests fail due to some missing ICU support. To run the tests:
+
+```bash
+$ cd tests/libcore
+$ ant
+```
+
+This will compile all tests and create a binary in `/tmp/robovm-libcore.$OS.$ARCH.$timestamp`. The JUnit report does not report individual tests, the console output has to be inspected for that.
+
+You can attach lldb for debugging as follows:
+```bash
+$ cd /tmp/robovm-libcore.$OS.$ARCH.$timestamp
+$ lldb ./test -- -rvm:mx256M -rvm:MainClass=RoboVMAllTests
+```
+
+The Java code has no debugging symbols, but the native parts of the runtime library have.
+
 ## Working with the code in Eclipse
 
 TBW
