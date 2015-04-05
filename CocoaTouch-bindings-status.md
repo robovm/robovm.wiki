@@ -18,7 +18,7 @@ has a list of all frameworks available in iOS.
 | CFNetwork               | C    | 2.0     | CF         | Done          | X      |
 | CloudKit                | ObjC | 8.0     | CK         | Done          | X      |
 | CoreAudio               | C    | 2.0     | Audio      | Needs cleanup |        |
-| CoreAudioKit            |      | 8.0     | CA         | Done          | X      |
+| CoreAudioKit            | ObjC | 8.0     | CA         | Done          | X      |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Done          | X      |
 | CoreData                | ObjC | 3.0     | NS         | Done          | X      |
 | CoreFoundation          | C    | 2.0     | CF         | Done          | X      |
