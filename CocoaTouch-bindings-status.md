@@ -73,4 +73,5 @@ has a list of all frameworks available in iOS.
 | SystemConfiguration     | C    | 2.0     | SC         | Done          | X      |
 | Twitter                 | ObjC | 5.0     | TW         | Done          | X      |
 | UIKit                   | ObjC | 2.0     | UI         | Done          | X      |
+| WatchKit                | ObjC | 8.0     | WK         | Done          | X      |
 | WebKit                  | ObjC | 8.0     | WK         | Done          | X      |
