@@ -11,7 +11,7 @@ has a list of all frameworks available in iOS.
 | AddressBookUI           | ObjC | 2.0     | AB         | Done          | X      |
 | AdSupport               | ObjC | 6.0     | AS         | Done          | X      |
 | AssetsLibrary           | ObjC | 4.0     | AL         | Done          | X      |
-| AudioToolbox            | C    | 2.0     | AU,Audio   | Needs cleanup | X      |
+| AudioToolbox            | C    | 2.0     | AU,Audio   | Done          | X      |
 | AudioUnit               | C    | 2.0     | AU,Audio   | Done          | X      |
 | AVFoundation            | ObjC | 2.2     | AV         | Done          | X      |
 | AVKit                   | ObjC | 8.0     | AV         | Done          | X      |
