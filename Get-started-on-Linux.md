@@ -27,5 +27,5 @@ javac -d classes/ HelloWorld.java
 
 Finally, compile the Java bytecode into native code and run the program using:
 ```
-robovm-1.0.0-alpha-04/bin/robovm -verbose -cp classes/ -run HelloWorld
+robovm-1.4.0/bin/robovm -verbose -cp classes/ -run HelloWorld
 ```
