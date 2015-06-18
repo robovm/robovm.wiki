@@ -5,10 +5,10 @@ Install required packages:
 sudo apt-get install build-essential gcc-multilib g++-multilib openjdk-7-jdk
 ```
 
-Download and extract the latest RoboVM release (currently 1.0.0-alpha-04):
+Download and extract the latest RoboVM release (currently 1.4.0):
 ```
-wget "http://download.robovm.org/robovm-1.0.0-alpha-04.tar.gz"
-tar xvfz robovm-1.0.0-alpha-04.tar.gz
+wget "http://download.robovm.org/robovm-1.4.0.tar.gz"
+tar xvfz robovm-1.4.0.tar.gz
 ```
 
 Create a simple Hello World sample and compile it using `javac`:
