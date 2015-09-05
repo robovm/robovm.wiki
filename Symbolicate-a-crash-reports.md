@@ -1,3 +1,5 @@
+If you use a recent enough version of RoboVM, your crash logs in Xcode Organizer/Device Manager should be symbolicated automatically for you, as RoboVM places the files required for symbolication in a path that is accessible for Xcode's `symbolicatecrash`. If you use a older version of RoboVM or this does not work for you, here is how to symbolicate crash logs manually.
+
 First we need to locate the `symbolicatecrash` executable:
 
 ```
@@ -30,6 +32,8 @@ export DEVELOPER_DIR=`xcode-select -print-path`
 Now connect your device, open Xcode and select Window -> Devices -> (Your device). Click the "View device logs" button, select the log and use the Export option from the context menu (right-click the log entry in the list of logs on the left).
 
 A `.crash` file will be created. To run `symbolicatecrash` we also need the path to the `.app` and `.dsym` folders of our application. If you use the Eclipse plugin these will be located in the `.metadata/.plugins/org.robovm.eclipse.ui/build` folder in your Eclipse workspace. If you use the Maven plugin you should have the folders in the `target/` folder. If the crash report comes from iTunesConnect you should have the `.app` folder in the folder where you created the `.IPA` file.
+
+**Note:** Newer versions of RoboVM use a ramdisk setup to speed up the build, which means your build data may instead be located somewhere like `/Volumes/RoboVM RAM Disk/tmp/path/to/your/workspace/.metadata/.plugins/org.robovm.eclipse.ui/build/`.
 
 Copy these files/folders somewhere where the symbolication script can find them. (It has to be findable via mdfind, so not in hidden folders like Eclipse's .metadata, and somewhere where your user has access rights.)
 
