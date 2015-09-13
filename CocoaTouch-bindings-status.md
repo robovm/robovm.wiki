@@ -17,6 +17,9 @@ has a list of all frameworks available in iOS.
 | AVKit                   | ObjC | 8.0     | AV         | Done          | X      |
 | CFNetwork               | C    | 2.0     | CF         | Done          | X      |
 | CloudKit                | ObjC | 8.0     | CK         | Done          | X      |
+| Contacts                | ObjC | 9.0     | CN         |               |        |
+| ContactsUI              | ObjC | 9.0     | CN         |               |        |
+| CoreSpotlight           | ObjC | 9.0     | CS         |               |        |
 | CoreAudio               | C    | 2.0     | Audio      | Done          | X      |
 | CoreAudioKit            | ObjC | 8.0     | CA         | Done          | X      |
 | CoreBluetooth           | ObjC | 5.0     | CB         | Done          | X      |
@@ -37,6 +40,7 @@ has a list of all frameworks available in iOS.
 | Foundation              | ObjC | 2.0     | NS         | Done          | X      |
 | GameController          | ObjC | 7.0     | GC         | Done          | X      |
 | GameKit                 | ObjC | 3.0     | GK         | Done          | X      |
+| GameplayKit             | ObjC | 9.0     | GK         |               |        |
 | GLKit                   | ObjC | 5.0     | GLK        | Done          | X      |
 | GSS                     | C    | 5.0     | gss        |               |        |
 | HealthKit               | ObjC | 8.0     | HK         | Done          | X      |
@@ -51,7 +55,10 @@ has a list of all frameworks available in iOS.
 | MediaToolbox            | C    | 6.0     | MT         | Done          | X      |
 | MessageUI               | ObjC | 3.0     | MF         | Done          | X      |
 | Metal                   | ObjC | 8.0     | MTL        | Done          | X      |
+| MetalKit                | ObjC | 9.0     | MTK        |               |        |
+| MetalPerformanceShaders | ObjC | 9.0     | MPS        |               |        |
 | MobileCoreServices      | C    | 3.0     | UT         | Done          | X      |
+| ModelIO                 | ObjC | 9.0     | MDL        |               |        |
 | MultipeerConnectivity   | ObjC | 7.0     | MC         | Done          | X      |
 | NetworkExtension        | ObjC | 8.0     | NE         | Done          | X      |
 | NewsstandKit            | ObjC | 5.0     | NK         | Done          | X      |
@@ -64,6 +71,7 @@ has a list of all frameworks available in iOS.
 | PushKit                 | ObjC | 8.0     | PK         | Done          | X      |
 | QuartzCore              | ObjC | 2.0     | CA         | Done          | X      |
 | QuickLook               | ObjC | 4.0     | QL         | Done          | X      |
+| ReplayKit               | ObjC | 9.0     | RP         |               |        |
 | SafariServices          | ObjC | 7.0     | SS         | Done          | X      |
 | SceneKit                | ObjC | 8.0     | SCN        | Done          | X      |
 | Security                | C    | 2.0     | CSSM,Sec   | Done          | X      |
@@ -73,5 +81,6 @@ has a list of all frameworks available in iOS.
 | SystemConfiguration     | C    | 2.0     | SC         | Done          | X      |
 | Twitter                 | ObjC | 5.0     | TW         | Done          | X      |
 | UIKit                   | ObjC | 2.0     | UI         | Done          | X      |
+| WatchConnectivity       | ObjC | 9.0     | WC         |               |        |
 | WatchKit                | ObjC | 8.0     | WK         | Done          | X      |
 | WebKit                  | ObjC | 8.0     | WK         | Done          | X      |
