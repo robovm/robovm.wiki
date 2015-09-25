@@ -1,14 +1,14 @@
-RoboVM can target Linux (x86 32-bit and 64-bit) and the tools can be run under Linux. But please note that **it is not yet possible to produce iOS apps under Linux**. You are restricted to building Linux console executables at this time. The instructions below are for Ubuntu 14.04 and may have to be changed if you use a more recent Ubuntu version or some other Linux distribution.
+RoboVM can target Linux (x86 32-bit and 64-bit) and the tools can be run under Linux. But please note that **it is not yet possible to produce iOS apps under Linux**. You are restricted to building Linux console executables at this time. The instructions below are for Ubuntu 15.10 and may have to be changed if you use a more recent Ubuntu version or some other Linux distribution.
 
 Install required packages:
 ```
-sudo apt-get install build-essential gcc-multilib g++-multilib openjdk-7-jdk
+sudo apt-get install build-essential gcc-multilib g++-multilib openjdk-7-jdk zlibc
 ```
 
-Download and extract the latest RoboVM release (currently 1.4.0):
+Download and extract the latest RoboVM release (currently 1.8.0):
 ```
-wget "http://download.robovm.org/robovm-1.4.0.tar.gz"
-tar xvfz robovm-1.4.0.tar.gz
+wget "http://download.robovm.org/robovm-1.8.0.tar.gz"
+tar xvfz robovm-1.8.0.tar.gz
 ```
 
 Create a simple Hello World sample and compile it using `javac`:
@@ -27,5 +27,5 @@ javac -d classes/ HelloWorld.java
 
 Finally, compile the Java bytecode into native code and run the program using:
 ```
-robovm-1.4.0/bin/robovm -verbose -cp classes/ -run HelloWorld
+robovm-1.8.0/bin/robovm -verbose -cp classes/ -run HelloWorld
 ```
